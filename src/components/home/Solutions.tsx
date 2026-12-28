@@ -25,39 +25,39 @@ const steps = [
 
 export function Solutions() {
   return (
-    <section className="bg-white py-20 md:py-28">
-      <div data-reveal className="mx-auto grid w-full max-w-[1120px] gap-12 px-5 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] md:gap-16 md:px-10">
-        <div>
-          <p data-reveal-child className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
-            Four decisions before a send
-          </p>
-          <h2
-            data-reveal-child
-            className="max-w-[420px] text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[40px]"
-          >
-            How a cannabis email program gets started.
-          </h2>
+    <section className="bg-navy-hero py-20 text-frost md:py-28">
+      <div data-reveal className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
+        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p data-reveal-child className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-sand">
+              Four decisions before a send
+            </p>
+            <h2
+              data-reveal-child
+              className="max-w-[520px] text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[40px]"
+            >
+              How a cannabis email program gets started.
+            </h2>
+          </div>
           <Link
             data-reveal-child
             href="/contact#contact-form"
-            className="mt-8 inline-flex rounded-full bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
+            className="inline-flex rounded-full bg-leaf px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-[#a8572d]"
           >
             Request free counts
           </Link>
         </div>
 
-        <ol className="space-y-0">
+        <ol className="mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {steps.map((step) => (
             <li
               key={step.id}
               data-reveal-child
-              className="grid gap-3 border-t border-navy/10 py-6 transition-colors duration-200 hover:bg-mist/70 sm:grid-cols-[64px_1fr] sm:gap-6 sm:px-3"
+              className="rounded-[8px] border border-frost/10 bg-frost/5 p-6 transition-colors duration-200 hover:border-leaf/50 hover:bg-frost/10"
             >
-              <p className="text-sm font-semibold tracking-[0.16em] text-leaf">{step.id}</p>
-              <div>
-                <h3 className="mb-2 text-lg font-semibold tracking-[-0.02em]">{step.title}</h3>
-                <p className="text-sm leading-6 text-foreground/70">{step.body}</p>
-              </div>
+              <p className="text-sm font-semibold tracking-[0.16em] text-sand">{step.id}</p>
+              <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em]">{step.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-frost/70">{step.body}</p>
             </li>
           ))}
         </ol>

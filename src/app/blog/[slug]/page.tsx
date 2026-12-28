@@ -140,7 +140,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     <main className="flex-1">
       <ScrollEffects>
         <Header overDark={false} />
-        <section className="bg-white pt-20">
+        <section className="bg-background pt-20">
           <div
             className={`mx-auto grid w-full max-w-[1120px] gap-12 px-5 py-12 md:px-10 md:py-16 ${
               related.length > 0
@@ -167,7 +167,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 680px"
                   quality={90}
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
 

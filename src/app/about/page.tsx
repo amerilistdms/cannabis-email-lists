@@ -3,7 +3,6 @@ import Image from "next/image";
 import { ArrowButton } from "@/components/ArrowButton";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { PageHero } from "@/components/PageHero";
 import { ScrollEffects } from "@/components/ScrollEffects";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -12,7 +11,7 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Cannabis Email Lists is the AmeriList practice for opt-in cannabis email files, mailing lists, and audience targeting. List work since 2002.",
   path: "/about",
-  image: "/images/about/about.jpg",
+  image: "/images/cova-software-kx9jGa2DLDk-unsplash.jpg",
 });
 
 const pillars = [
@@ -37,92 +36,106 @@ export default function AboutPage() {
   return (
     <main className="flex-1">
       <ScrollEffects>
-        <Header overDark />
-        <PageHero
-          title={
-            <h1 className="break-words text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-frost sm:text-[48px] md:text-[56px]">
+        <Header overDark={false} />
+
+        <section className="relative overflow-hidden bg-background pt-20" aria-label="About hero">
+          <div
+            className="pointer-events-none absolute inset-0"
+            aria-hidden
+            style={{
+              background:
+                "radial-gradient(ellipse 50% 60% at 90% 0%, rgba(197,106,58,0.14), transparent 58%), radial-gradient(ellipse 40% 50% at 0% 80%, rgba(212,180,131,0.22), transparent 55%)",
+            }}
+          />
+          <div className="relative mx-auto w-full max-w-[1120px] px-5 pb-10 pt-10 md:px-10 md:pb-14 md:pt-14">
+            <p data-hero className="mb-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
+              About the practice
+            </p>
+            <h1
+              data-hero
+              className="max-w-[760px] break-words text-[34px] font-semibold leading-[1.06] tracking-[-0.04em] sm:text-[48px] md:text-[58px]"
+            >
               The AmeriList practice for cannabis email lists.
             </h1>
-          }
-        >
-          <p className="text-base leading-7 text-frost/80">
-            A division of AmeriList, built for marketers who need adult cannabis and CBD
-            audiences they can actually email, mail, and follow up.
-          </p>
-          <ArrowButton href="/contact#contact-form" variant="frost">
-            Request free counts
-          </ArrowButton>
-        </PageHero>
-
-        <section data-reveal className="bg-white py-16 md:py-24">
-          <div className="mx-auto grid w-full max-w-[1120px] grid-cols-1 gap-10 px-5 md:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] md:items-center md:gap-16 md:px-10">
-            <div data-reveal-child className="min-w-0 space-y-6">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
-                The work
+            <div data-hero className="mt-8 flex max-w-[640px] flex-col items-start gap-6">
+              <p className="text-base leading-7 text-foreground/72">
+                A division of AmeriList, built for marketers who need adult cannabis and CBD
+                audiences they can actually email, mail, and follow up.
               </p>
-              <h2 className="max-w-[520px] break-words text-[30px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[42px]">
+              <ArrowButton href="/contact#contact-form" variant="navy" className="shrink-0">
+                Request free counts
+              </ArrowButton>
+            </div>
+          </div>
+          <figure data-hero className="relative mx-auto h-[240px] w-full max-w-[1280px] overflow-hidden md:h-[420px]">
+            <Image
+              src="/images/cova-software-kx9jGa2DLDk-unsplash.jpg"
+              alt="Dispensary staff reviewing a customer order at the counter"
+              fill
+              loading="eager"
+              fetchPriority="high"
+              className="object-cover object-[center_35%]"
+              sizes="100vw"
+            />
+          </figure>
+        </section>
+
+        <section data-reveal className="bg-background py-16 md:py-24">
+          <div className="mx-auto grid w-full max-w-[1120px] grid-cols-1 gap-10 px-5 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-16 md:px-10">
+            <div data-reveal-child>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">The work</p>
+              <h2 className="mt-3 max-w-[420px] text-[30px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[40px]">
                 Lists for marketers who sell cannabis.
               </h2>
-              <div className="space-y-4 text-[15px] leading-7 text-foreground/75 md:text-base">
-                <p>
-                  Dispensaries, product brands, delivery services, and agencies come here when
-                  platform ads stall and a broad consumer file wastes the send. We narrow to
-                  adults whose interests and purchases match the offer.
-                </p>
-                <p>
-                  AmeriList has compiled audience data since 2002. Cannabis Email Lists is that
-                  practice, pointed at this category and at the inbox first.
-                </p>
-              </div>
             </div>
-
-            <div data-reveal-child className="relative aspect-[4/3] overflow-hidden rounded-[28px] md:aspect-[5/4]">
-              <Image
-                src="/images/about/about.jpg"
-                alt="Dispensary consultation at a retail cannabis counter"
-                fill
-                priority
-                unoptimized
-                className="object-cover object-center"
-                sizes="(max-width: 768px) 100vw, 560px"
-              />
+            <div data-reveal-child className="space-y-4 text-[15px] leading-7 text-foreground/75 md:text-base">
+              <p>
+                Dispensaries, product brands, delivery services, and agencies come here when
+                platform ads stall and a broad consumer file wastes the send. We narrow to
+                adults whose interests and purchases match the offer.
+              </p>
+              <p>
+                AmeriList has compiled audience data since 2002. Cannabis Email Lists is that
+                practice, pointed at this category and at the inbox first.
+              </p>
             </div>
           </div>
         </section>
 
-        <section data-reveal className="bg-mist py-16 md:py-24">
+        <section data-reveal className="bg-navy-hero py-16 text-frost md:py-24">
           <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
             <h2 data-reveal-child className="mb-12 max-w-[560px] text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] md:text-[42px]">
               What stays the same on every campaign.
             </h2>
-
-            <div className="grid gap-4 md:grid-cols-3">
+            <ol className="divide-y divide-frost/12 border-y border-frost/12">
               {pillars.map((item) => (
-                <article key={item.n} data-reveal-child className="lift-card rounded-[22px] border border-transparent bg-white p-6">
-                  <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.18em] text-leaf">{item.n}</p>
-                  <h3 className="mb-3 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
-                  <p className="text-[15px] leading-6 text-foreground/70">{item.body}</p>
-                </article>
+                <li
+                  key={item.n}
+                  data-reveal-child
+                  className="grid gap-3 py-7 md:grid-cols-[80px_minmax(0,280px)_1fr] md:items-start md:gap-8"
+                >
+                  <p className="text-xs font-semibold tracking-[0.18em] text-sand">{item.n}</p>
+                  <h3 className="text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
+                  <p className="text-[15px] leading-6 text-frost/70">{item.body}</p>
+                </li>
               ))}
-            </div>
+            </ol>
           </div>
         </section>
 
-        <section data-reveal className="bg-white py-16 md:py-24">
+        <section data-reveal className="bg-mist py-16 md:py-24">
           <div className="mx-auto grid w-full max-w-[1120px] grid-cols-1 items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-10">
-            <div data-reveal-child className="relative aspect-[16/11] overflow-hidden rounded-[28px]">
+            <div data-reveal-child className="relative aspect-[4/5] overflow-hidden rounded-[4px_36px_4px_36px] md:aspect-[5/6]">
               <Image
-                src="/images/blog/direct-mail-hero.jpg"
-                alt="Marketing team planning a cannabis campaign"
+                src="/images/pot-head-coffee-nK_yoE7gYtY-unsplash.jpg"
+                alt="Notebook, coffee, and a CBD coffee bag on a wooden table"
                 fill
                 className="object-cover object-center"
                 sizes="(max-width: 768px) 100vw, 560px"
               />
             </div>
             <div data-reveal-child className="space-y-5">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
-                Since 2002
-              </p>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">Since 2002</p>
               <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] md:text-[40px]">
                 AmeriList experience, aimed at this category.
               </h2>

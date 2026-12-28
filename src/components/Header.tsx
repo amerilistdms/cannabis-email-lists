@@ -71,7 +71,7 @@ export function Header({ overDark = true }: HeaderProps) {
               alt="AmeriList"
               width={141}
               height={29}
-              priority
+              loading="eager"
               className="h-[22px] w-auto sm:h-[26px]"
             />
             <span
@@ -147,7 +147,7 @@ export function Header({ overDark = true }: HeaderProps) {
         </div>
 
         {open && (
-          <div className={`border-t px-5 py-3 lg:hidden ${onDark ? "border-frost/10 bg-navy-hero" : "border-navy/10 bg-white"}`}>
+          <div className={`border-t px-5 py-3 lg:hidden ${onDark ? "border-frost/10 bg-navy-hero" : "border-navy/10 bg-frost"}`}>
             <nav className="mx-auto flex w-full max-w-[1200px] flex-col gap-1 pb-2">
               {links.map((link) => (
                 <Link

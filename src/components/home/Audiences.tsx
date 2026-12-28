@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const audiences = [
@@ -52,20 +53,34 @@ export function Audiences() {
           </Link>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2">
-          {audiences.map((item, index) => (
-            <article
-              key={item.title}
-              data-reveal-child
-              className="lift-card rounded-[22px] border border-transparent bg-white p-6 shadow-[0_10px_30px_rgba(15,28,36,0.04)]"
-            >
-              <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
-                {String(index + 1).padStart(2, "0")}
-              </p>
-              <h3 className="mb-2 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
-              <p className="text-sm leading-6 text-foreground/65">{item.copy}</p>
-            </article>
-          ))}
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+          <figure data-reveal-child className="relative aspect-[4/5] overflow-hidden rounded-[8px] lg:sticky lg:top-24">
+            <Image
+              src="/images/pot-head-coffee-nK_yoE7gYtY-unsplash.jpg"
+              alt="Notebook, coffee, and a CBD coffee bag on a wooden table"
+              fill
+              className="object-cover object-center"
+              sizes="(max-width: 1024px) 100vw, 440px"
+            />
+          </figure>
+
+          <ol className="divide-y divide-navy/10 border-y border-navy/10">
+            {audiences.map((item, index) => (
+              <li
+                key={item.title}
+                data-reveal-child
+                className="grid gap-2 py-5 transition-colors duration-200 hover:bg-background/70 sm:grid-cols-[56px_1fr] sm:gap-5 sm:px-2"
+              >
+                <p className="text-xs font-semibold tracking-[0.16em] text-leaf">
+                  {String(index + 1).padStart(2, "0")}
+                </p>
+                <div>
+                  <h3 className="text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-foreground/65">{item.copy}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </section>

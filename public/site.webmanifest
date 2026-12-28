@@ -4,8 +4,8 @@
   "description": "Opt-in cannabis email lists, mailing lists, and audience data from AmeriList.",
   "start_url": "/home",
   "display": "browser",
-  "background_color": "#0f1c24",
-  "theme_color": "#0f1c24",
+  "background_color": "#1c1612",
+  "theme_color": "#1c1612",
   "icons": [
     {
       "src": "/favicon.png",

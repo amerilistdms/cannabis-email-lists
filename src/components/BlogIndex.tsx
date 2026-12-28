@@ -36,7 +36,7 @@ export function BlogIndex() {
   const hasQuery = query.trim().length > 0;
 
   return (
-    <section className="bg-white pt-20">
+    <section className="bg-background pt-20">
       <div className="mx-auto w-full max-w-[1120px] px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-14">
         <div data-hero className="mb-12 grid gap-8 border-b border-navy/10 pb-10 md:grid-cols-[minmax(0,1fr)_minmax(0,380px)] md:items-end">
           <div>

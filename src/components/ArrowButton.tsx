@@ -30,10 +30,10 @@ export function ArrowButton({
 
   const variants = {
     frost: "bg-frost text-navy-hero hover:bg-white",
-    leaf: "bg-leaf text-white hover:bg-[#34784c]",
+    leaf: "bg-leaf text-white hover:bg-[#a8572d]",
     navy: "bg-navy-hero text-frost hover:bg-leaf",
     ink: "bg-navy-hero text-frost hover:bg-leaf",
-    copper: "bg-leaf text-white hover:bg-[#34784c]",
+    copper: "bg-leaf text-white hover:bg-[#a8572d]",
     light: "bg-frost text-navy-hero hover:bg-white",
     "outline-dark": "border border-navy/20 bg-transparent text-foreground hover:border-navy/50",
     "outline-white": "border border-frost/35 bg-transparent text-frost hover:border-frost/70",
@@ -52,7 +52,7 @@ export function ArrowButton({
         event.preventDefault();
         scrollToHash(hash);
       }}
-      className={`inline-flex w-fit max-w-full items-center justify-center rounded-full px-5 py-3 text-sm font-semibold tracking-[-0.01em] transition-colors ${variants[variant]} ${className}`}
+      className={`inline-flex w-fit max-w-full shrink-0 items-center justify-center whitespace-nowrap rounded-full px-5 py-3 text-sm font-semibold tracking-[-0.01em] transition-colors ${variants[variant]} ${className}`}
     >
       {children}
     </Link>

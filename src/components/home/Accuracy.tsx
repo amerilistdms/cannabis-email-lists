@@ -18,7 +18,7 @@ const points = [
 
 export function Accuracy() {
   return (
-    <section className="bg-mist">
+    <section className="bg-background">
       <div data-reveal className="mx-auto w-full max-w-[1120px] px-5 py-20 md:px-10 md:py-28">
         <h2
           data-reveal-child
@@ -27,14 +27,10 @@ export function Accuracy() {
           A tighter email list keeps the budget on buyers.
         </h2>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-3">
+        <div className="mt-12 grid gap-10 border-t border-navy/10 pt-10 md:grid-cols-3">
           {points.map((point) => (
-            <article
-              key={point.n}
-              data-reveal-child
-              className="lift-card rounded-[22px] border border-transparent bg-white p-6"
-            >
-              <p className="lift-card__index mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">{point.n}</p>
+            <article key={point.n} data-reveal-child>
+              <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">{point.n}</p>
               <h3 className="mb-3 text-lg font-semibold leading-snug tracking-[-0.02em]">{point.title}</h3>
               <p className="text-sm leading-6 text-foreground/70">{point.body}</p>
             </article>

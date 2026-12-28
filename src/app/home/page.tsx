@@ -21,7 +21,7 @@ export default function HomePage() {
   return (
     <main className="flex-1">
       <ScrollEffects>
-        <Header overDark />
+        <Header overDark={false} />
         <Hero />
         <WhyChooseUs />
         <Audiences />

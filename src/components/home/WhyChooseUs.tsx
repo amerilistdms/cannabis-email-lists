@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const offerings = [
@@ -37,44 +38,56 @@ const offerings = [
 
 export function WhyChooseUs() {
   return (
-    <section className="bg-white py-20 md:py-28">
-      <div data-reveal className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+    <section className="bg-background py-20 md:py-28">
+      <div data-reveal className="mx-auto grid w-full max-w-[1120px] gap-12 px-5 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-16 md:px-10">
+        <div data-reveal-child className="relative min-h-[320px] overflow-hidden rounded-[8px] md:sticky md:top-24 md:min-h-[560px] md:self-start">
+          <Image
+            src="/images/cova-software-kx9jGa2DLDk-unsplash.jpg"
+            alt="Dispensary staff reviewing a customer order at the counter"
+            fill
+            className="object-cover object-center"
+            sizes="(max-width: 768px) 100vw, 480px"
+          />
+        </div>
+
+        <div>
           <h2
             data-reveal-child
-            className="max-w-[560px] text-[34px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[42px]"
+            className="max-w-[520px] text-[34px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[42px]"
           >
             Email still reaches cannabis buyers when ads stall.
           </h2>
-          <p data-reveal-child className="max-w-[360px] text-[15px] leading-7 text-foreground/70">
+          <p data-reveal-child className="mt-5 max-w-[460px] text-[15px] leading-7 text-foreground/70">
             Lists are the start. The rest is the outreach that turns an adult consumer into a
             customer for a dispensary, brand, or delivery service.
           </p>
-        </div>
 
-        <ol className="mt-12 grid gap-4 md:grid-cols-2">
-          {offerings.map((item, index) => (
-            <li
-              key={item.title}
-              data-reveal-child
-              className="lift-card rounded-2xl border border-navy/8 bg-mist/60 p-6 md:p-7"
+          <ol className="mt-10 divide-y divide-navy/10 border-y border-navy/10">
+            {offerings.map((item, index) => (
+              <li
+                key={item.title}
+                data-reveal-child
+                className="grid gap-2 py-4 transition-colors duration-200 hover:bg-mist/80 sm:grid-cols-[48px_1fr] sm:gap-4 sm:px-2"
+              >
+                <p className="text-xs font-semibold tracking-[0.16em] text-leaf">
+                  {String(index + 1).padStart(2, "0")}
+                </p>
+                <div>
+                  <h3 className="text-base font-semibold tracking-[-0.02em]">{item.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-foreground/65">{item.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <div data-reveal-child className="mt-8">
+            <Link
+              href="/services"
+              className="inline-flex rounded-full bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
             >
-              <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
-                {String(index + 1).padStart(2, "0")}
-              </p>
-              <h3 className="mb-2 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
-              <p className="text-sm leading-6 text-foreground/65">{item.description}</p>
-            </li>
-          ))}
-        </ol>
-
-        <div data-reveal-child className="mt-8">
-          <Link
-            href="/services"
-            className="inline-flex rounded-full bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
-          >
-            All list services
-          </Link>
+              All list services
+            </Link>
+          </div>
         </div>
       </div>
     </section>

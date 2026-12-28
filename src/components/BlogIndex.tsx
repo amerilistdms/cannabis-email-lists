@@ -36,67 +36,50 @@ export function BlogIndex() {
   const hasQuery = query.trim().length > 0;
 
   return (
-    <section className="bg-frost pt-20">
-      <div className="mx-auto flex w-full max-w-[1120px] flex-col items-center px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-12">
-        <div data-hero className="mb-10 flex max-w-[720px] flex-col items-center gap-6 text-center md:mb-14 md:gap-[24px]">
-          <h1 className="flex flex-wrap items-baseline justify-center gap-x-2.5 text-[34px] leading-none sm:text-[40px] md:text-[60px] md:leading-[65px]">
-            <span className="font-light text-foreground">Our</span>
-            <span className="font-serif-accent text-[36px] leading-none tracking-[-0.02em] text-green sm:text-[42px] md:text-[62px] md:leading-[69px]">
-              Consumer
-            </span>
-            <span className="font-light text-foreground">Stories</span>
-          </h1>
-          <p className="max-w-[403px] text-base leading-6 text-foreground">
-            Explore how our partners are deepening connections and engagement with their
-            communities.
-          </p>
+    <section className="bg-white pt-20">
+      <div className="mx-auto w-full max-w-[1120px] px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-14">
+        <div data-hero className="mb-12 grid gap-8 border-b border-navy/10 pb-10 md:grid-cols-[minmax(0,1fr)_minmax(0,380px)] md:items-end">
+          <div>
+            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
+              Journal
+            </p>
+            <h1 className="text-[36px] font-semibold leading-[1.05] tracking-[-0.035em] md:text-[52px]">
+              Notes on cannabis lists.
+            </h1>
+            <p className="mt-4 max-w-[520px] text-base leading-7 text-foreground/70">
+              Practical notes on email lists, mailing lists, and audience data for adult cannabis
+              and CBD campaigns.
+            </p>
+          </div>
 
-          <label className="mt-2 flex w-full max-w-[495px] items-center justify-between gap-3 rounded-full border border-foreground py-[5px] pl-5 pr-[5px]">
-            <span className="sr-only">Search Stories</span>
+          <label className="flex w-full items-center gap-3 rounded-md border border-navy/15 bg-mist/50 px-4 py-3">
+            <span className="sr-only">Search articles</span>
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search Stories"
+              placeholder="Search articles"
               autoComplete="off"
               spellCheck={false}
-              className="min-w-0 flex-1 bg-transparent text-sm tracking-[0.14px] text-foreground outline-none placeholder:text-foreground"
+              className="min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-foreground/40"
             />
             {hasQuery ? (
               <button
                 type="button"
                 onClick={() => setQuery("")}
-                className="grid size-10 shrink-0 place-items-center rounded-full bg-blue text-frost"
+                className="text-sm font-semibold text-leaf"
                 aria-label="Clear search"
               >
-                <span className="text-lg leading-none" aria-hidden>
-                  ×
-                </span>
+                Clear
               </button>
-            ) : (
-              <span
-                className="grid size-10 shrink-0 place-items-center rounded-full bg-blue"
-                aria-hidden
-              >
-                <Image
-                  src="/images/blog/search-icon.svg"
-                  alt=""
-                  width={19}
-                  height={19}
-                  className="size-[18px]"
-                />
-              </span>
-            )}
+            ) : null}
           </label>
         </div>
 
         {filtered.length > 0 ? (
-          <div className="grid w-full grid-cols-1 gap-x-10 gap-y-16 sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-20">
+          <div className="grid w-full grid-cols-1 gap-10 md:grid-cols-3">
             {filtered.map((post) => (
-              <article key={post.slug} className="flex flex-col gap-8">
-                <Link
-                  href={`/blog/${post.slug}`}
-                  className="relative block h-[200px] w-full overflow-hidden"
-                >
+              <article key={post.slug} className="flex flex-col gap-5">
+                <Link href={`/blog/${post.slug}`} className="relative block h-[220px] w-full overflow-hidden rounded-[22px]">
                   <Image
                     src={post.image}
                     alt={post.title}
@@ -106,29 +89,27 @@ export function BlogIndex() {
                     quality={90}
                   />
                 </Link>
-                <div className="flex flex-col gap-4 text-left">
-                  <div className="flex flex-col gap-2">
-                    <p className="font-serif text-base italic font-normal text-blue">
-                      {post.category}
-                    </p>
-                    <h2 className="max-w-[291px] text-lg font-bold leading-snug text-foreground">
-                      <Link href={`/blog/${post.slug}`} className="hover:text-green">
-                        {post.title}
-                      </Link>
-                    </h2>
-                  </div>
-                  <p className="line-clamp-5 text-base leading-6 text-foreground">{post.excerpt}</p>
+                <div className="flex flex-col gap-3">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-leaf">
+                    {post.category}
+                  </p>
+                  <h2 className="text-2xl font-semibold leading-tight tracking-[-0.02em]">
+                    <Link href={`/blog/${post.slug}`} className="hover:text-leaf">
+                      {post.title}
+                    </Link>
+                  </h2>
+                  <p className="line-clamp-4 text-[15px] leading-7 text-foreground/70">{post.excerpt}</p>
                 </div>
               </article>
             ))}
           </div>
         ) : (
-          <div className="flex w-full max-w-[420px] flex-col items-center gap-4 py-16 text-center">
+          <div className="flex w-full max-w-[420px] flex-col items-start gap-4 py-16">
             <p className="text-base text-foreground">No stories match “{query.trim()}”.</p>
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="text-sm text-blue underline-offset-2 hover:underline"
+              className="text-sm text-leaf underline-offset-2 hover:underline"
             >
               Clear search
             </button>

@@ -1,9 +1,9 @@
 {
-  "name": "cannabis-website-v2",
+  "name": "cannabis-email-lists",
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": "20.x"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "next dev",

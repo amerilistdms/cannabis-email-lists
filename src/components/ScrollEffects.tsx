@@ -75,6 +75,15 @@ export function ScrollEffects({ children }: { children: React.ReactNode }) {
       });
 
       requestAnimationFrame(() => ScrollTrigger.refresh());
+
+      const fallback = window.setTimeout(() => {
+        gsap.set("[data-hero], [data-reveal], [data-reveal-child]", {
+          autoAlpha: 1,
+          y: 0,
+        });
+      }, 1800);
+
+      return () => window.clearTimeout(fallback);
     },
     { scope: root }
   );

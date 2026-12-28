@@ -1,13 +1,12 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 type ArrowButtonProps = {
   href: string;
   children: React.ReactNode;
-  variant?: "light" | "outline-dark" | "outline-white";
+  variant?: "frost" | "leaf" | "navy" | "outline-dark" | "outline-white" | "light" | "copper" | "ink";
   accent?: "blue" | "green" | "frost";
   className?: string;
 };
@@ -24,26 +23,21 @@ function scrollToHash(hash: string) {
 export function ArrowButton({
   href,
   children,
-  variant = "outline-dark",
-  accent = "blue",
+  variant = "navy",
   className = "",
 }: ArrowButtonProps) {
   const pathname = usePathname();
 
   const variants = {
-    light: "border border-line bg-white text-foreground",
-    "outline-dark": "border border-foreground bg-transparent text-foreground",
-    "outline-white": "border border-frost bg-transparent text-frost",
+    frost: "bg-frost text-navy-hero hover:bg-white",
+    leaf: "bg-leaf text-white hover:bg-[#34784c]",
+    navy: "bg-navy-hero text-frost hover:bg-leaf",
+    ink: "bg-navy-hero text-frost hover:bg-leaf",
+    copper: "bg-leaf text-white hover:bg-[#34784c]",
+    light: "bg-frost text-navy-hero hover:bg-white",
+    "outline-dark": "border border-navy/20 bg-transparent text-foreground hover:border-navy/50",
+    "outline-white": "border border-frost/35 bg-transparent text-frost hover:border-frost/70",
   };
-
-  const accents = {
-    blue: "bg-blue",
-    green: "bg-green",
-    frost: "bg-frost",
-  };
-
-  const arrowSrc =
-    accent === "frost" ? "/images/figma/arrow-dark.svg" : "/images/figma/arrow.svg";
 
   const hashIndex = href.indexOf("#");
   const hash = hashIndex >= 0 ? href.slice(hashIndex + 1) : "";
@@ -58,21 +52,9 @@ export function ArrowButton({
         event.preventDefault();
         scrollToHash(hash);
       }}
-      className={`group inline-flex w-fit max-w-full items-center gap-2.5 rounded-full py-[5px] pl-4 pr-[5px] text-sm tracking-[0.14px] transition-opacity hover:opacity-90 sm:pl-5 ${variants[variant]} ${className}`}
+      className={`inline-flex w-fit max-w-full items-center justify-center rounded-md px-5 py-3 text-sm font-semibold tracking-[-0.01em] transition-colors ${variants[variant]} ${className}`}
     >
-      <span className="min-w-0">{children}</span>
-      <span
-        className={`grid size-10 place-items-center rounded-full ${accents[accent]}`}
-        aria-hidden
-      >
-        <Image
-          src={arrowSrc}
-          alt=""
-          width={14}
-          height={14}
-          className="size-3.5 transition-transform duration-300 ease-out group-hover:rotate-45"
-        />
-      </span>
+      {children}
     </Link>
   );
 }

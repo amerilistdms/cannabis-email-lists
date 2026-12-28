@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: projectRoot,
   },
+  images: {
+    qualities: [75, 90],
+  },
 };
 
 export default nextConfig;

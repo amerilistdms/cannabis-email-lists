@@ -11,267 +11,277 @@ export type Post = {
   category: string;
   title: string;
   excerpt: string;
+  seoDescription?: string;
   image: string;
   content: ContentBlock[];
 };
 
 export const posts: Post[] = [
   {
-    slug: "how-cannabis-industry-data-gets-compiled",
-    category: "Cannabis Industry Data",
-    title: "How Cannabis Industry Data Gets Compiled",
+    slug: "how-to-use-a-cannabis-email-list",
+    category: "Cannabis Email Marketing",
+    title: "How to Use a Cannabis Email List When Ads Are Restricted",
     image: "/images/blog/article-hero.jpg",
     excerpt:
-      "If you're buying a cannabis email list, the first question worth asking is where the records came from. Most providers answer it vaguely, and the answer matters more in this industry than in almost any other.",
+      "Most cannabis and CBD brands cannot rely on social and search ads the way other retailers can. A targeted, opt-in email list is often the first channel that still reaches adult consumers directly.",
+    seoDescription:
+      "How dispensaries and CBD brands use opt-in cannabis email lists to reach adult consumers when ad platforms restrict the category.",
     content: [
       {
         type: "heading",
-        text: "How Cannabis Industry Data Is Compiled",
+        text: "Why email still matters in this category",
       },
       {
         type: "paragraph",
-        text: "If you're buying a cannabis email list, the first question worth asking is where the records came from. Most providers answer it vaguely, and the answer matters more in this industry than in almost any other.",
+        text: "Search and social platforms continue to limit cannabis advertising. Even when a campaign is approved, targeting is narrow and the cost of a click keeps rising. Email gives a dispensary or brand a direct line to adults who already showed interest in the category.",
       },
       {
         type: "paragraph",
-        text: "Cannabis is federally illegal and state-regulated, which means the usual data sources either don't apply or apply unevenly. A national consumer database that works fine for retail or insurance doesn't map cleanly onto an industry where legal status, licensing structure, and public record availability change at every state line.",
-      },
-      {
-        type: "paragraph",
-        text: "So here is how cannabis industry data actually gets compiled, source by source, and what each one is worth.",
+        text: "That only works if the file is built for this audience. A general consumer list will fill an inbox with people who will never open a dispensary offer. A [cannabis email list](/services) starts from interest, purchase signals, geography, and adult age.",
       },
       {
         type: "heading",
-        text: "State License Registries",
-      },
-      {
-        type: "paragraph",
-        text: "This is the foundation of most legitimate cannabis B2B data.",
-      },
-      {
-        type: "paragraph",
-        text: "Every state with a legal market licenses its operators, and most publish those licenses as public record. That gives you a verified list of who is legally operating, what they're licensed to do, and where.",
+        text: "Who a cannabis email list can reach",
       },
       {
         type: "lead",
-        text: "Cannabis license data typically breaks down by type:",
+        text: "The useful segments are the ones that match the offer:",
       },
       {
         type: "list",
         items: [
-          "Cultivation",
-          "Manufacturing and processing",
-          "Distribution",
-          "Retail and dispensary",
-          "Testing laboratories",
-          "Delivery services",
-          "Microbusiness",
+          "Cannabis users: adults with lifestyle and behavioral indicators tied to cannabis.",
+          "CBD buyers: shoppers of oils, gummies, topicals, and related wellness products.",
+          "Dispensary shoppers: consumers associated with retail visits, delivery, and local store traffic.",
+          "Medical marijuana patients: audiences for clinics, care services, and medical-focused brands.",
+          "Industry professionals: people who work in cultivation, retail, and related businesses.",
         ],
       },
       {
+        type: "heading",
+        text: "Opt-in records protect the send",
+      },
+      {
         type: "paragraph",
-        text: "The value is that it's authoritative. A licensed dispensary in Colorado is a licensed dispensary — not an inference from a website scrape or a directory listing that went stale three years ago.",
+        text: "Not every email file is equal. Permission-based records come from people who agreed to receive offers. That improves deliverability and keeps more of the campaign in the inbox instead of spam.",
       },
       {
         type: "callout",
-        text: "The limitation is that license registries give you the business, not the person. Most publish a business name, address, license number, and status. Some include a contact name. Very few include an email address.",
-      },
-      {
-        type: "paragraph",
-        text: "Turning a registry into a usable dispensary email list requires a second step, and that's where compilation quality diverges sharply between providers.",
+        text: "Cannabis senders already start from a harder position with filters. A poorly sourced list makes that worse. Ask where the records came from before you buy.",
       },
       {
         type: "heading",
-        text: "Business Registration and Corporate Filings",
+        text: "A practical first campaign",
+      },
+      {
+        type: "lead",
+        text: "Keep the first send narrow.",
       },
       {
         type: "paragraph",
-        text: "Secretary of State filings add the corporate layer that license data omits: registered agents, officers, formation dates, and parent company relationships.",
+        text: "A state or trade-area file of dispensary shoppers will usually outperform a national blast. Lead with a clear offer, keep creative adult-focused, and include a working unsubscribe.",
+      },
+      {
+        type: "lead",
+        text: "Then add a second channel.",
       },
       {
         type: "paragraph",
-        text: "That matters in cannabis specifically because of how ownership is structured. Multi-state operators frequently hold licenses under separate LLCs in each state, and a license registry alone won't reveal that fourteen entities report to the same corporate parent. Corporate filings connect them.",
+        text: "Pair the email with [direct mail](/blog/cannabis-mailing-lists-for-local-markets) in the same ZIP Codes. The postcard introduces the brand. The email follows while the offer is still on the counter.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/article-hero3.jpg",
+        alt: "Laptop showing campaign analytics after an email send",
+      },
+      {
+        type: "heading",
+        text: "Start with counts, not a guess",
       },
       {
         type: "paragraph",
-        text: "For anyone selling into MSOs rather than independents, this is where the targeting actually happens.",
+        text: "Cannabis Email Lists is a division of [AmeriList](/about). Tell us the audience and the market, and we will come back with free counts and a recommendation for email, mail, or both.",
+      },
+      {
+        type: "paragraph",
+        text: "[Request your free counts](/contact#contact-form) to see how many adult cannabis consumers you can reach.",
+      },
+    ],
+  },
+  {
+    slug: "cannabis-mailing-lists-for-local-markets",
+    category: "Cannabis Direct Mail",
+    title: "Cannabis Mailing Lists for Local Dispensary and CBD Markets",
+    image: "/images/blog/direct-mail-hero.jpg",
+    excerpt:
+      "A new store, a delivery zone, or a CBD launch still needs local households. Targeted mailing lists let marketers reach adult consumers at home when digital ads are limited.",
+    seoDescription:
+      "How cannabis mailing lists and geographic targeting help dispensaries and CBD brands reach local adult households.",
+    content: [
+      {
+        type: "heading",
+        text: "Mail still works where ads stall",
+      },
+      {
+        type: "paragraph",
+        text: "Paid search and social networks still restrict cannabis promotions. A well-timed postcard or menu stays in the home, which is useful for dispensaries, delivery services, and CBD brands that need local traffic.",
+      },
+      {
+        type: "paragraph",
+        text: "The mistake is mailing an entire ZIP Code. Broad saturation wastes print and postage on households with no interest in the category. Stronger campaigns combine [geographic cannabis markets](/list-options) with consumer interest and purchase indicators.",
+      },
+      {
+        type: "heading",
+        text: "What to narrow before you print",
+      },
+      {
+        type: "lead",
+        text: "A targeted marijuana mailing list can be cut by:",
+      },
+      {
+        type: "list",
+        items: [
+          "Dispensary trade areas: households within a 3-, 5-, or 10-mile radius of the store or delivery zone.",
+          "State, county, city, and ZIP Code: every drop should follow legal markets and local rules.",
+          "Dispensary shoppers: consumers associated with retail visits and repeat local engagement.",
+          "CBD and wellness buyers: households already purchasing tinctures, topicals, and supplements.",
+          "Medical marijuana patients: audiences for clinics and medical-focused brands.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Postage makes accuracy expensive",
+      },
+      {
+        type: "paragraph",
+        text: "Every undeliverable piece costs print, postage, and a missed customer. Verified, deduplicated postal records protect the budget before a postcard goes to press. [Data enhancement and modeling](/services) can then expand from your best customers into nearby households with similar signals.",
+      },
+      {
+        type: "callout",
+        text: "Test a small drop in the core trade area before you scale. Measure redemptions, then roll the winner into neighboring ZIP Codes.",
+      },
+      {
+        type: "heading",
+        text: "Pair mail with email",
+      },
+      {
+        type: "paragraph",
+        text: "Direct mail performs on its own. Response usually climbs when the same offer also goes to an [opt-in cannabis email list](/blog/how-to-use-a-cannabis-email-list) in that market. The household sees the brand twice in the same window.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/article-hero2.jpg",
+        alt: "Team reviewing a local direct mail and email campaign",
+      },
+      {
+        type: "heading",
+        text: "Keep the creative adult-focused",
+      },
+      {
+        type: "paragraph",
+        text: "Follow state rules on disclaimers, license numbers, and age-gating. Use a QR code, promo code, or dedicated landing page so each drop can be measured.",
+      },
+      {
+        type: "heading",
+        text: "Get counts for your local market",
+      },
+      {
+        type: "paragraph",
+        text: "As a division of [AmeriList](/about), Cannabis Email Lists can size a local dispensary mailing list, a CBD buyer file, or a coordinated mail-and-email campaign. [Request free counts](/contact#contact-form) for the markets you serve.",
+      },
+    ],
+  },
+  {
+    slug: "where-cannabis-consumer-data-comes-from",
+    category: "Cannabis Audience Data",
+    title: "Where Cannabis Consumer Data Comes From",
+    image: "/images/custom/blog-hero.jpg",
+    excerpt:
+      "Before you buy a cannabis email list, ask how the records were compiled. In a state-regulated category, the source of the file shapes response, deliverability, and compliance.",
+    seoDescription:
+      "How cannabis consumer email and mailing lists are compiled, what to ask a provider, and why source quality matters.",
+    content: [
+      {
+        type: "heading",
+        text: "The first question is the source",
+      },
+      {
+        type: "paragraph",
+        text: "If you are buying a cannabis email list, ask where the records came from. Many providers answer that vaguely. In this category the answer affects response rates, inbox placement, and whether the file is even usable.",
+      },
+      {
+        type: "paragraph",
+        text: "Cannabis is state-regulated, so a national consumer database built for retail or insurance does not map cleanly onto legal status, age rules, and advertising limits that change at every state line.",
+      },
+      {
+        type: "heading",
+        text: "Consumer signals, not a single master file",
+      },
+      {
+        type: "paragraph",
+        text: "Consumer cannabis data is usually assembled from several kinds of signals: survey and questionnaire responses, purchase-behavior modeling, lifestyle and interest indicators, and loyalty data where it has been licensed for marketing use.",
+      },
+      {
+        type: "lead",
+        text: "Two points matter before you send:",
+      },
+      {
+        type: "list",
+        items: [
+          "Some cannabis affinity is inferred rather than confirmed. Ask how the flag was determined.",
+          "Marketing to consumers is tighter than B2B outreach, with age rules and state advertising limits that vary widely.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A provider who cannot explain the source is selling a guess. Ask for the mix of sources, the refresh cycle, and the suppression applied before delivery.",
+      },
+      {
+        type: "heading",
+        text: "Business data is a separate file",
+      },
+      {
+        type: "paragraph",
+        text: "Reaching dispensaries, cultivators, and manufacturers is a different job. State license registries, corporate filings, trade events, and industry publications can support a B2B list. Those sources identify businesses. They rarely produce a clean consumer email file on their own.",
       },
       {
         type: "image",
         src: "/images/blog/article-mid.jpg",
-        alt: "Hands typing on a laptop with data overlays",
+        alt: "Hands working on a laptop with audience data on screen",
       },
       {
         type: "heading",
-        text: "Trade Shows and Industry Events",
+        text: "What happens after compilation",
       },
       {
         type: "paragraph",
-        text: "Cannabis has an unusually dense event calendar — MJBizCon, Hall of Flowers, regional expos, cultivation conferences. Attendee and exhibitor data from these events is a common source for cannabis business leads.",
-      },
-      {
-        type: "paragraph",
-        text: "Quality varies enormously. Exhibitor lists are usually reliable and often published openly. Attendee data is a different matter: it depends on what the registrant consented to, whether the organizer licenses it, and how it was collected. Some is properly permissioned. Some isn't, and gets resold several times before reaching an end buyer.",
-      },
-      {
-        type: "callout",
-        text: "Ask directly whether event-sourced records came with distribution rights attached.",
-      },
-      {
-        type: "heading",
-        text: "Industry Publications and Subscriptions",
-      },
-      {
-        type: "paragraph",
-        text: "Trade publications, newsletters, and research subscriptions generate opt-in data from people who work in the sector and identified themselves as such.",
-      },
-      {
-        type: "paragraph",
-        text: "This is generally the highest-intent source in a cannabis industry database. Someone who subscribed to a cultivation trade journal has told you their role, their interests, and their willingness to receive email — three things a scraped record can never confirm.",
-      },
-      {
-        type: "paragraph",
-        text: "The tradeoff is volume. Subscription-sourced data is smaller than compiled data and skews toward the segment of the industry that reads trade press.",
-      },
-      {
-        type: "heading",
-        text: "Company Websites and Directories",
-      },
-      {
-        type: "paragraph",
-        text: "Web-sourced data fills gaps that public records leave open — contact names, direct emails, role titles, company size indicators.",
-      },
-      {
-        type: "paragraph",
-        text: "It's also where quality problems concentrate. Scraped data has no verification behind it and decays quickly. In an industry with cannabis's turnover, it decays faster than most: businesses close, licenses lapse, and staff move between operators constantly.",
-      },
-      {
-        type: "callout",
-        text: "A provider using web sources should be running verification on top of them. One using web sources as the verification is selling you guesses.",
-      },
-      {
-        type: "image",
-        src: "/images/blog/article-idea.jpg",
-        alt: "Data, analysis, and idea neon graphic",
-      },
-      {
-        type: "heading",
-        text: "Consumer Data: A Separate Question Entirely",
-      },
-      {
-        type: "paragraph",
-        text: "Everything above concerns B2B — reaching businesses in the cannabis supply chain.",
-      },
-      {
-        type: "paragraph",
-        text: "Consumer cannabis data is a different category with different problems. Sources include survey and questionnaire responses, purchase-behavior modelling, lifestyle and interest indicators, and loyalty programme data where dispensaries have licensed it.",
+        text: "Raw records are not a campaign-ready list. Deduplication, email verification, postal hygiene, and suppression of opt-outs are what turn a compiled file into something you can send.",
       },
       {
         type: "lead",
-        text: "Two things to understand:",
-      },
-      {
-        type: "list",
-        items: [
-          "Much of it is inferred rather than confirmed — a \"cannabis consumer\" flag frequently comes from modelling rather than a direct statement of use.",
-          "The regulatory picture around marketing to cannabis consumers is considerably tighter than around B2B, with age-verification requirements and state-specific advertising restrictions that vary widely.",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "If someone offers you a consumer cannabis file, ask specifically how the cannabis affinity was determined.",
-      },
-      {
-        type: "heading",
-        text: "What Happens After Compilation",
-      },
-      {
-        type: "paragraph",
-        text: "Raw compiled data isn't a usable cannabis mailing list. The processing between compilation and delivery is what separates providers.",
-      },
-      {
-        type: "lead",
-        text: "Deduplication across sources.",
-      },
-      {
-        type: "paragraph",
-        text: "The same dispensary appears in a license registry, a trade show exhibitor list, and three directories. Merging those into one record without losing detail is non-trivial.",
-      },
-      {
-        type: "lead",
-        text: "License status verification.",
-      },
-      {
-        type: "paragraph",
-        text: "Cannabis businesses lose licenses, get suspended, and close at higher rates than most industries. A record valid at compilation may not be valid at delivery.",
-      },
-      {
-        type: "lead",
-        text: "Email verification.",
-      },
-      {
-        type: "paragraph",
-        text: "Confirming addresses are deliverable before the file ships, rather than letting your bounce rate discover it afterward. This is what separates verified cannabis contacts from a name dump.",
-      },
-      {
-        type: "lead",
-        text: "Suppression.",
-      },
-      {
-        type: "paragraph",
-        text: "Removing addresses that have opted out, complained, or been flagged.",
-      },
-      {
-        type: "lead",
-        text: "Enhancement.",
-      },
-      {
-        type: "paragraph",
-        text: "Appending firmographics — employee count, revenue estimate, license type, years operating — that make real targeting possible.",
-      },
-      {
-        type: "heading",
-        text: "What to Ask Your Provider",
-      },
-      {
-        type: "lead",
-        text: "Before you buy a cannabis email list, ask:",
+        text: "Before you buy, ask:",
       },
       {
         type: "list",
         items: [
           "Which sources make up this file, and in what proportion?",
-          "How recently was license status verified?",
           "Are email addresses verified, and by what method?",
           "How often is the file refreshed?",
           "What suppression is applied?",
-          "Can I select by license type, state, and business size?",
-          "What are the usage terms?",
+          "Can the count be cut by state, ZIP Code, and audience type?",
         ],
       },
       {
-        type: "paragraph",
-        text: "A provider who compiled the data themselves answers these easily. One reselling a file they bought often can't.",
-      },
-      {
         type: "heading",
-        text: "Why It Matters More in Cannabis",
+        text: "Why source quality matters more here",
       },
       {
         type: "paragraph",
-        text: "In most industries, poor data costs you response rate. In cannabis it costs more than that.",
+        text: "In most categories, weak data costs response rate. In cannabis it can also cost sender reputation, because filters already treat the category with caution. A poorly compiled list makes that harder, not easier.",
       },
       {
         type: "paragraph",
-        text: "The regulatory environment is unforgiving, the platforms are restrictive, and sending to bad addresses in an industry already treated with suspicion by filtering systems compounds quickly. Cannabis senders start from a harder position on deliverability than most, and a poorly compiled list makes that worse rather than better.",
-      },
-      {
-        type: "callout",
-        text: "Knowing where your data came from isn't due diligence for its own sake. It's the difference between a campaign that reaches licensed operators who can actually buy from you, and one that quietly burns your sending reputation on addresses that stopped being real two years ago.",
-      },
-      {
-        type: "paragraph",
-        text: "Whether you're looking for cannabis consumer email lists, marijuana mailing lists, CBD buyer audiences, or custom audience targeting solutions, our team is here to help. Contact AmeriList today!",
+        text: "Cannabis Email Lists helps marketers size adult consumer audiences for email, mail, and related channels. [Contact the team](/contact#contact-form) for counts in your market.",
       },
     ],
   },

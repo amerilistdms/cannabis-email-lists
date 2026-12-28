@@ -1,0 +1,21 @@
+{
+  "name": "Cannabis Email Lists",
+  "short_name": "Cannabis Lists",
+  "description": "Opt-in cannabis email lists, mailing lists, and audience data from AmeriList.",
+  "start_url": "/home",
+  "display": "browser",
+  "background_color": "#0f1c24",
+  "theme_color": "#0f1c24",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

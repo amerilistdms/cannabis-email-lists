@@ -3,20 +3,24 @@ import { ArrowButton } from "@/components/ArrowButton";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { PageHero } from "@/components/PageHero";
 import { ScrollEffects } from "@/components/ScrollEffects";
-import "./contact-hero.css";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact | Cannabis Email Lists",
-};
+export const metadata: Metadata = createPageMetadata({
+  title: "Request Cannabis List Counts",
+  description:
+    "Request free cannabis email and mailing list counts, book a call, or ask AmeriList about audience targeting for your campaign.",
+  path: "/contact",
+});
 
 const topics = [
-  "Your target audience",
-  "Geographic markets",
-  "Marketing channels",
-  "Available audience counts",
-  "Pricing options",
-  "Campaign recommendations",
+  "The audience you want to reach",
+  "States, cities, or trade areas",
+  "Email, mail, phone, or digital",
+  "Available record counts",
+  "Pricing for the file or campaign",
+  "A recommended next step",
 ];
 
 export default function ContactPage() {
@@ -24,73 +28,56 @@ export default function ContactPage() {
     <main className="flex-1">
       <ScrollEffects>
         <Header overDark />
-        <section className="contact-hero" aria-label="Contact hero">
-          <div className="contact-hero__aurora" aria-hidden>
-            <div className="contact-hero__stripes" />
+        <PageHero
+          title={
+            <h1 className="break-words text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-frost sm:text-[48px] md:text-[56px]">
+              Tell us who you need to reach.
+            </h1>
+          }
+        >
+          <p className="text-base leading-7 text-frost/80">
+            Share the audience, the market, and the channel. We come back with counts and a
+            way to reach those adult cannabis and CBD consumers.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <ArrowButton href="tel:+18004572899" variant="outline-white">
+              Call 1-800-457-2899
+            </ArrowButton>
+            <ArrowButton href="#contact-form" variant="frost">
+              Request free counts
+            </ArrowButton>
           </div>
-          <div className="contact-hero__glow contact-hero__glow--blue" aria-hidden />
-          <div className="contact-hero__glow contact-hero__glow--green" aria-hidden />
-          <div className="contact-hero__glow contact-hero__glow--blue-left" aria-hidden />
-          <div className="contact-hero__glow contact-hero__glow--green-left" aria-hidden />
-          <div className="contact-hero__texture" aria-hidden />
-          <div className="contact-hero__scrim" aria-hidden />
+        </PageHero>
 
-          <div className="relative z-10 mx-auto flex min-h-[calc(100svh-5rem)] w-full max-w-[1200px] flex-col justify-between gap-12 px-5 pb-16 pt-10 md:gap-16 md:px-10 md:pb-20 md:pt-8">
-            <div data-hero className="max-w-[730px] space-y-8">
-              <h1>
-                <span className="block text-[32px] font-light leading-[1.15] text-frost sm:text-[48px] md:text-[60px] md:leading-[65px]">
-                  Let&apos;s Discuss Your
-                </span>
-                <span className="font-serif-accent block text-[34px] leading-[1.15] tracking-[-0.02em] text-green sm:text-[52px] md:text-[62px] md:leading-[69px]">
-                  Cannabis Marketing Goals
-                </span>
-              </h1>
-              <p className="max-w-[690px] text-lg text-frost/90 md:text-2xl">
-                Whether you&apos;re looking for cannabis consumer email lists, marijuana mailing
-                lists, CBD buyer audiences, or custom audience targeting solutions, our team is here
-                to help.
-              </p>
-            </div>
-
-            <div data-hero className="max-w-[642px] space-y-5">
-              <p className="text-lg font-bold uppercase tracking-[0.04em]">Schedule A Free Consultation</p>
-              <div className="h-px w-full bg-frost/25" />
-              <ul className="space-y-2.5 text-xl text-frost/90 md:text-2xl">
-                {topics.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-
-            <div data-hero className="flex flex-col gap-4 sm:flex-row sm:flex-wrap md:gap-8">
-              <ArrowButton href="tel:+18004572899" variant="outline-white" accent="blue">
-                Call Today
-              </ArrowButton>
-              <ArrowButton href="#contact-form" variant="outline-white" accent="green">
-                Request Free Counts
-              </ArrowButton>
-            </div>
+        <section className="bg-mist py-12 md:py-16">
+          <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
+            <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-leaf">
+              What we cover on a first call
+            </p>
+            <ul className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+              {topics.map((item, index) => (
+                <li key={item} className="rounded-2xl bg-white px-5 py-4 text-sm text-foreground/75">
+                  <span className="mr-2 font-semibold text-leaf">{String(index + 1).padStart(2, "0")}</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        <section id="contact-form" data-reveal className="bg-frost py-16 md:py-20">
+        <section id="contact-form" data-reveal className="bg-white py-16 md:py-20">
           <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
             <div data-reveal-child className="mb-10 max-w-[640px]">
-              <h2 className="text-[32px] leading-none sm:text-[36px] md:text-[48px]">
-                <span className="block font-light leading-[1.2] text-glow md:leading-[65px]">
-                  Get In
-                </span>
-                <span className="font-serif-accent block leading-[1.2] tracking-[-0.02em] text-green md:leading-[69px]">
-                  Touch
-                </span>
+              <h2 className="text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] md:text-[42px]">
+                Send the campaign details.
               </h2>
-              <p className="mt-4 text-base leading-6 text-foreground">
-                Share a few details about your campaign and we&apos;ll follow up with available
-                counts, pricing options, and recommendations.
+              <p className="mt-4 text-base leading-7 text-foreground/72">
+                A few notes on the audience and the market are enough. We follow up with counts,
+                pricing, and a recommendation.
               </p>
             </div>
 
-            <div data-reveal-child className="glass overflow-hidden rounded-2xl px-4 py-6 md:px-8 md:py-8">
+            <div data-reveal-child className="rounded-[24px] border border-navy/10 bg-mist/40 px-4 py-6 md:px-8 md:py-8">
               <ContactForm />
             </div>
           </div>

@@ -1,66 +1,36 @@
-import Image from "next/image";
-import { ArrowButton } from "@/components/ArrowButton";
+import Link from "next/link";
 
 export function CtaSection() {
   return (
-    <section className="relative overflow-hidden bg-white py-16 md:py-20">
-      <div className="relative mx-auto w-full max-w-[1120px] px-5 md:px-10">
-        <Image
-          src="/images/figma/leaf-deco-1.svg"
-          alt=""
-          width={280}
-          height={360}
-          className="pointer-events-none absolute left-[-48px] top-1/2 hidden w-[140px] -translate-y-1/2 rotate-[23deg] opacity-90 md:block lg:left-[-64px] lg:w-[170px] xl:left-[-80px] xl:w-[200px]"
-          aria-hidden
-        />
-        <Image
-          src="/images/figma/leaf-deco-2.svg"
-          alt=""
-          width={280}
-          height={360}
-          className="pointer-events-none absolute right-[-48px] top-1/2 hidden w-[140px] -translate-y-1/2 -scale-y-100 rotate-[157deg] opacity-90 md:block lg:right-[-64px] lg:w-[170px] xl:right-[-80px] xl:w-[200px]"
-          aria-hidden
-        />
-
+    <section className="bg-white px-5 py-16 md:px-10 md:py-24">
+      <div
+        data-reveal
+        className="relative mx-auto flex w-full max-w-[1120px] flex-col gap-8 overflow-hidden rounded-[28px] bg-navy-hero px-7 py-12 text-frost md:flex-row md:items-end md:justify-between md:px-12 md:py-14"
+      >
         <div
-          data-reveal
-          className="relative mx-auto flex w-full max-w-[545px] flex-col items-center gap-10 md:gap-[57px]"
-        >
-          <div data-reveal-child className="flex flex-col items-center gap-6 text-center">
-            <h2 className="text-[32px] sm:text-[36px] md:text-[48px]">
-              <span className="block font-light leading-[1.2] text-glow md:leading-[65px]">
-                Ready to Reach More
-              </span>
-              <span className="font-serif-accent block leading-[1.2] tracking-[-0.02em] text-green md:leading-[69px]">
-                Cannabis Consumers?
-              </span>
-            </h2>
-            <p className="max-w-[513px] text-base leading-6 text-foreground">
-              Get a free market analysis and discover how many cannabis consumers are available in
-              your target market.
-            </p>
-          </div>
-
-          <div data-reveal-child className="flex w-full flex-col items-center gap-10">
-            <div className="relative h-[220px] w-full overflow-hidden rounded-xl md:h-[295px]">
-              <Image
-                src="/images/blog/article-hero.jpg"
-                alt="Marketer reviewing cannabis audience data for a campaign"
-                fill
-                className="object-cover object-[center_20%]"
-                sizes="545px"
-              />
-            </div>
-            <div className="flex flex-wrap items-center justify-center gap-4">
-              <ArrowButton href="/contact#contact-form" accent="blue">
-                Request Counts Now
-              </ArrowButton>
-              <ArrowButton href="/contact" accent="green">
-                Book a Call
-              </ArrowButton>
-            </div>
-          </div>
+          className="pointer-events-none absolute inset-0"
+          style={{
+            backgroundImage:
+              "radial-gradient(ellipse 50% 80% at 0% 50%, rgba(61,138,88,0.28), transparent 60%), radial-gradient(ellipse 40% 60% at 100% 100%, rgba(201,180,138,0.16), transparent 55%)",
+          }}
+          aria-hidden
+        />
+        <div data-reveal-child className="relative max-w-[640px]">
+          <h2 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.035em] sm:text-[40px]">
+            See how many inboxes you can reach.
+          </h2>
+          <p className="mt-4 max-w-[520px] text-base leading-7 text-frost/75">
+            Tell us the audience and the market. We come back with free counts and a
+            recommendation for email, mail, or both.
+          </p>
         </div>
+        <Link
+          data-reveal-child
+          href="/contact#contact-form"
+          className="relative inline-flex w-fit shrink-0 rounded-md bg-frost px-5 py-3 text-sm font-semibold text-navy-hero transition-colors hover:bg-white"
+        >
+          Request counts now
+        </Link>
       </div>
     </section>
   );

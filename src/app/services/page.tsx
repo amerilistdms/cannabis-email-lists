@@ -5,46 +5,47 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { PageHero } from "@/components/PageHero";
 import { ScrollEffects } from "@/components/ScrollEffects";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Services | Cannabis Email Lists",
-};
+export const metadata: Metadata = createPageMetadata({
+  title: "Cannabis List and Outreach Services",
+  description:
+    "Cannabis email lists, mailing lists, audience profiling, modeling, data enhancement, and multichannel support from AmeriList.",
+  path: "/services",
+});
 
 const services = [
   {
     title: "Cannabis Consumer Lists",
-    icon: "/images/figma/svc-1.svg",
-    copy: "Target consumers based on cannabis interest, marijuana usage indicators, CBD purchasing behavior, demographics, geography, and lifestyle factors.",
+    copy: "Adult audiences selected by cannabis interest, CBD purchase signals, geography, and lifestyle indicators.",
   },
   {
     title: "Cannabis Email Lists",
-    icon: "/images/figma/svc-2.svg",
-    copy: "Reach marijuana interested consumers through targeted email marketing solutions.",
+    copy: "Opt-in email files for marketers who need a direct line to consumers already in the category.",
   },
   {
     title: "Cannabis Mailing Lists",
-    icon: "/images/figma/svc-3.svg",
-    copy: "Build direct mail campaigns targeting qualified cannabis audiences nationwide.",
+    copy: "Household records for postcards, menus, and local offers in legal markets and dispensary trade areas.",
   },
   {
     title: "Audience Profiling",
-    icon: "/images/figma/svc-4.svg",
-    copy: "Identify the characteristics of your best customers and discover similar prospects.",
+    copy: "A clear picture of the customers who already respond, so the next file looks like them.",
   },
   {
     title: "Audience Modeling",
-    icon: "/images/figma/svc-5.svg",
-    copy: "Expand your reach by finding consumers who closely resemble your current customer base.",
+    copy: "Lookalikes built from your buyers, not from a generic adult interest file.",
   },
   {
     title: "Data Enhancement",
-    icon: "/images/figma/svc-6.svg",
-    copy: "Append additional contact information and demographic insights to improve targeting.",
+    copy: "Append email, postal, phone, and demographic detail to the names you already have.",
   },
   {
     title: "Custom Audience Development",
-    icon: "/images/figma/svc-7.svg",
-    copy: "Create highly specialized cannabis audiences based on your exact campaign requirements.",
+    copy: "A file cut to the product, the state, and the channel you actually plan to use.",
+  },
+  {
+    title: "Multichannel Marketing",
+    copy: "Email, mail, phone, and digital kept on one audience so the campaign stays consistent.",
   },
 ];
 
@@ -55,47 +56,47 @@ export default function ServicesPage() {
         <Header overDark />
         <PageHero
           title={
-            <h1>
-              <span className="font-serif-accent block text-[36px] leading-[1.15] tracking-[-0.02em] sm:text-[42px] md:text-[62px] md:leading-[69px]">
-                Cannabis Marketing
-              </span>
-              <span className="block text-[34px] font-light leading-[1.15] text-frost sm:text-[40px] md:text-[60px] md:leading-[65px]">
-                Data Solutions
-              </span>
+            <h1 className="break-words text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-frost sm:text-[48px] md:text-[56px]">
+              Lists, email, and campaign support.
             </h1>
           }
         >
-          <p className="text-base leading-6 text-frost/85">
-            Cannabis Email Lists provides targeted audience data solutions designed to help
-            cannabis businesses acquire new customers, improve campaign performance, and maximize
-            marketing ROI.
+          <p className="text-base leading-7 text-frost/80">
+            Cannabis Email Lists builds the audience and supports the outreach, so dispensaries
+            and brands can acquire customers without relying on restricted ad platforms.
           </p>
-          <ArrowButton href="/contact" variant="outline-white" accent="blue">
-            Request a Data Consultation
+          <ArrowButton href="/contact#contact-form" variant="frost">
+            Request a consultation
           </ArrowButton>
         </PageHero>
 
-        <section data-reveal className="bg-frost px-5 py-16 md:px-10 md:py-24">
-          <div className="mx-auto grid w-full max-w-[1120px] gap-4 sm:grid-cols-2 lg:gap-5">
-            {services.map((item) => (
-              <article
-                key={item.title}
-                data-reveal-child
-                className="glass flex flex-col gap-5 rounded-[24px] p-6 transition-all duration-300 hover:-translate-y-1 hover:bg-white/55 md:p-7"
-              >
-                <div className="grid size-12 place-items-center rounded-2xl bg-green">
-                  <Image
-                    src={item.icon}
-                    alt=""
-                    width={28}
-                    height={28}
-                    className="h-7 w-7 object-contain"
-                  />
-                </div>
-                <h2 className="text-lg font-bold tracking-[-0.01em]">{item.title}</h2>
-                <p className="text-base leading-6 text-foreground/70">{item.copy}</p>
-              </article>
-            ))}
+        <section data-reveal className="bg-white pt-16 md:pt-24">
+          <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
+            <figure data-reveal-child className="relative aspect-[2/1] overflow-hidden rounded-[28px]">
+              <Image
+                src="/images/home/Digital Audience Targeting.jpg"
+                alt="Marketer reviewing audience targeting on a laptop"
+                fill
+                className="object-cover object-center"
+                sizes="(max-width: 1120px) 100vw, 1120px"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section data-reveal className="bg-white py-16 md:py-24">
+          <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
+            <ol className="grid gap-4 sm:grid-cols-2">
+              {services.map((item, index) => (
+                <li key={item.title} data-reveal-child className="rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8">
+                  <p className="mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
+                    {String(index + 1).padStart(2, "0")}
+                  </p>
+                  <h2 className="mb-2 text-xl font-semibold tracking-[-0.02em]">{item.title}</h2>
+                  <p className="text-sm leading-6 text-foreground/70">{item.copy}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
         <div data-reveal>

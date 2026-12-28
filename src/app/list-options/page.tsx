@@ -1,55 +1,50 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { ArrowButton } from "@/components/ArrowButton";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { PageHero } from "@/components/PageHero";
 import { ScrollEffects } from "@/components/ScrollEffects";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "List Options | Cannabis Email Lists",
-};
+export const metadata: Metadata = createPageMetadata({
+  title: "Cannabis Email and Mailing List Options",
+  description:
+    "Reach cannabis users, medical patients, CBD buyers, investors, lifestyle enthusiasts, industry professionals, and local dispensary markets.",
+  path: "/list-options",
+});
 
 const lists = [
   {
     title: "Cannabis Users List",
-    icon: "/images/figma/list-1.svg",
-    copy: "Consumers identified through marijuana related behavioral and interest indicators.",
+    copy: "Adult consumers identified through cannabis-related behavior, survey, and interest indicators.",
   },
   {
     title: "Medical Marijuana Patients List",
-    icon: "/images/figma/list-2.svg",
-    copy: "Audience segments associated with medical marijuana interests and healthcare related cannabis categories.",
+    copy: "Segments associated with medical cannabis interest and healthcare-oriented product use.",
   },
   {
     title: "CBD Users List",
-    icon: "/images/figma/list-3.svg",
-    copy: "Consumers interested in CBD products, wellness supplements, and alternative therapies.",
+    copy: "Buyers of CBD oils, gummies, topicals, and related wellness products.",
   },
   {
     title: "Cannabis Investors List",
-    icon: "/images/figma/list-4.svg",
-    copy: "Individuals interested in cannabis stocks, investments, and industry growth opportunities.",
+    copy: "Adults following cannabis stocks, industry growth, and related investment topics.",
   },
   {
     title: "Cannabis Lifestyle Enthusiasts",
-    icon: "/images/figma/list-5.svg",
-    copy: "Consumers engaged with cannabis related media, events, products, and culture.",
+    copy: "Consumers engaged with cannabis media, events, products, and culture.",
   },
   {
     title: "Cannabis Industry Professionals",
-    icon: "/images/figma/list-6.svg",
-    copy: "Reach professionals working within cannabis related industries and businesses.",
+    copy: "People working in cultivation, retail, manufacturing, and related cannabis businesses.",
   },
   {
     title: "Dispensary Customer Audiences",
-    icon: "/images/figma/list-7.svg",
-    copy: "Target audiences associated with dispensary shopping behavior and cannabis retail engagement.",
+    copy: "Audiences tied to dispensary visits, delivery use, and local retail engagement.",
   },
   {
     title: "Geographic Cannabis Markets",
-    icon: "/images/figma/list-8.svg",
-    copy: "Target audiences within specific states, counties, cities, ZIP Codes, or dispensary trade areas.",
+    copy: "Counts cut by state, county, city, ZIP Code, or a dispensary trade area.",
   },
 ];
 
@@ -60,45 +55,33 @@ export default function ListOptionsPage() {
         <Header overDark />
         <PageHero
           title={
-            <h1>
-              <span className="font-serif-accent block text-[36px] leading-[1.15] tracking-[-0.02em] sm:text-[42px] md:text-[62px] md:leading-[69px]">
-                Cannabis Audience
-              </span>
-              <span className="block text-[34px] font-light leading-[1.15] text-frost sm:text-[40px] md:text-[60px] md:leading-[65px]">
-                Data Categories
-              </span>
+            <h1 className="break-words text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-frost sm:text-[48px] md:text-[56px]">
+              The audiences you can email and mail.
             </h1>
           }
         >
-          <p className="text-base leading-6 text-frost/85">
-            Our Cannabis Audience Data Categories offer detailed audience segments based on
-            demographics, purchase behavior, business type, and consumer interests, helping
-            cannabis marketers build more precise and effective campaigns.
+          <p className="text-base leading-7 text-frost/80">
+            Segments built from interest, purchase signals, business type, and geography, so
+            the file matches the offer and the market you actually serve.
           </p>
-          <ArrowButton href="/contact" variant="outline-white" accent="blue">
-            Request a Data Consultation
+          <ArrowButton href="/contact#contact-form" variant="frost">
+            Request free counts
           </ArrowButton>
         </PageHero>
 
-        <section data-reveal className="bg-frost px-5 py-16 md:px-10 md:py-24">
-          <div className="mx-auto grid w-full max-w-[1120px] gap-4 sm:grid-cols-2 lg:gap-5">
-            {lists.map((item) => (
+        <section data-reveal className="bg-white px-5 py-16 md:px-10 md:py-24">
+          <div className="mx-auto grid w-full max-w-[1120px] gap-4 sm:grid-cols-2">
+            {lists.map((item, index) => (
               <article
                 key={item.title}
                 data-reveal-child
-                className="glass flex flex-col gap-5 rounded-[24px] p-6 transition-all duration-300 hover:-translate-y-1 hover:bg-white/55 md:p-7"
+                className="rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8"
               >
-                <div className="grid size-12 place-items-center rounded-2xl bg-green">
-                  <Image
-                    src={item.icon}
-                    alt=""
-                    width={28}
-                    height={28}
-                    className="h-7 w-7 object-contain"
-                  />
-                </div>
-                <h2 className="text-lg font-bold tracking-[-0.01em]">{item.title}</h2>
-                <p className="text-base leading-6 text-foreground/70">{item.copy}</p>
+                <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">
+                  {String(index + 1).padStart(2, "0")}
+                </p>
+                <h2 className="mb-3 text-xl font-semibold tracking-[-0.02em]">{item.title}</h2>
+                <p className="text-[15px] leading-7 text-foreground/70">{item.copy}</p>
               </article>
             ))}
           </div>

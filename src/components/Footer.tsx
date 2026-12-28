@@ -1,117 +1,103 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowButton } from "./ArrowButton";
 
-const listOptions = [
-  "Cannabis Users",
-  "CBD Users",
-  "Medical MJ Patients",
-  "Cannabis Investors",
-  "Dispensary Shoppers",
-  "Industry Professionals",
+const lists = [
+  "Cannabis users",
+  "CBD buyers",
+  "Medical patients",
+  "Dispensary shoppers",
+  "Industry professionals",
 ];
 
 const services = [
-  "Cannabis Consumer",
-  "Cannabis Email Lists",
-  "Cannabis Mailing Lists",
-  "Audience Profiling",
-  "Audience Modeling",
-  "Data Enhancement",
-  "Custom Audiences",
+  "Email lists",
+  "Mailing lists",
+  "Audience modeling",
+  "Data enhancement",
+  "Custom audiences",
 ];
 
 const company = [
   { href: "/home", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
-  { href: "/blog", label: "Blog" },
+  { href: "/blog", label: "Journal" },
 ];
 
 export function Footer() {
   return (
-    <footer className="w-full">
-      <div className="bg-green text-frost">
-        <div className="mx-auto flex w-full max-w-[1120px] flex-col gap-12 px-5 py-12 md:px-10 md:pt-[50px] md:pb-10">
-          <div className="flex flex-col justify-between gap-10 lg:flex-row lg:gap-20">
-            <div className="flex flex-wrap gap-10 md:gap-20">
-              <div>
-                <p className="mb-2 text-sm font-bold tracking-[0.14px]">List Options</p>
-                <ul className="space-y-2 text-sm tracking-[0.14px]">
-                  {listOptions.map((item) => (
-                    <li key={item}>
-                      <Link href="/list-options" className="hover:opacity-80">
-                        {item}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <p className="mb-2 text-sm font-bold tracking-[0.14px]">Services</p>
-                <ul className="space-y-2 text-sm tracking-[0.14px]">
-                  {services.map((item) => (
-                    <li key={item}>
-                      <Link href="/services" className="hover:opacity-80">
-                        {item}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <p className="mb-2 text-sm font-bold tracking-[0.14px]">Company</p>
-                <ul className="space-y-2 text-sm tracking-[0.14px]">
-                  {company.map((item) => (
-                    <li key={item.href}>
-                      <Link href={item.href} className="hover:opacity-80">
-                        {item.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div className="w-full max-w-[393px]">
-              <p className="mb-2.5 text-2xl">Cannabis Email Lists</p>
-              <p className="mb-8 text-sm leading-5 tracking-[0.14px] text-frost/90">
-                Audience data and marketing lists that help cannabis brands generate leads through
-                email, direct mail, and digital acquisition campaigns.
-              </p>
-              <div className="flex flex-wrap gap-5">
-                <ArrowButton
-                  href="mailto:info@amerilist.com?subject=Request%20Free%20Counts"
-                  variant="outline-white"
-                  accent="blue"
-                >
-                  Request Free Counts
-                </ArrowButton>
-                <ArrowButton
-                  href="mailto:info@amerilist.com?subject=Book%20a%20Call"
-                  variant="outline-white"
-                  accent="blue"
-                >
-                  Book a Call
-                </ArrowButton>
-              </div>
-            </div>
+    <footer className="bg-navy-hero text-frost">
+      <div className="mx-auto flex w-full max-w-[1120px] flex-col gap-12 px-5 py-12 md:px-10 md:pt-14 md:pb-8">
+        <div className="flex flex-col justify-between gap-10 lg:flex-row lg:gap-16">
+          <div className="max-w-[300px]">
+            <Image
+              src="/images/logo nav white.svg"
+              alt="AmeriList Cannabis Email Lists"
+              width={168}
+              height={35}
+              className="h-8 w-auto"
+            />
+            <p className="mt-5 text-sm leading-6 text-frost/75">
+              Opt-in email files and matching audience data for dispensaries, brands, and agencies
+              that need to reach adult cannabis and CBD consumers.
+            </p>
           </div>
 
-          <p className="text-center text-[18px] leading-snug text-frost sm:text-[26px] md:text-[33px] md:leading-tight">
-            A division of AmeriList. Audience data &amp; marketing solutions since 2002
-          </p>
-        </div>
-      </div>
-
-      <div className="bg-navy-hero text-frost">
-        <div className="mx-auto flex w-full max-w-[1120px] flex-col gap-3 px-5 py-5 text-sm tracking-[0.14px] sm:flex-row sm:items-center sm:justify-between md:px-10">
-          <div className="flex flex-wrap gap-8">
-            <Link href="/privacy">Privacy Policy</Link>
-            <Link href="/terms">Terms of Service</Link>
-            <Link href="/cookies">Cookie Policy</Link>
+          <div className="flex flex-wrap gap-10 md:gap-16">
+            <div>
+              <p className="mb-2 text-sm font-bold">Lists</p>
+              <ul className="space-y-2 text-sm text-frost/80">
+                {lists.map((item) => (
+                  <li key={item}>
+                    <Link href="/list-options" className="hover:text-frost">
+                      {item}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className="mb-2 text-sm font-bold">Services</p>
+              <ul className="space-y-2 text-sm text-frost/80">
+                {services.map((item) => (
+                  <li key={item}>
+                    <Link href="/services" className="hover:text-frost">
+                      {item}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className="mb-2 text-sm font-bold">Company</p>
+              <ul className="space-y-2 text-sm text-frost/80">
+                {company.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} className="hover:text-frost">
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
-          <p>© 2026 Cannabis Email Lists. All Rights Reserved.</p>
         </div>
+
+        <div className="flex flex-col gap-4 border-t border-frost/12 pt-6 text-sm text-frost/70 sm:flex-row sm:items-center sm:justify-between">
+          <p>A division of AmeriList. Audience data since 2002.</p>
+          <div className="flex flex-wrap gap-x-6 gap-y-2">
+            <Link href="/privacy" className="hover:text-frost">
+              Privacy
+            </Link>
+            <Link href="/terms" className="hover:text-frost">
+              Terms
+            </Link>
+            <Link href="/cookies" className="hover:text-frost">
+              Cookies
+            </Link>
+          </div>
+        </div>
+        <p className="text-sm text-frost/50">© 2026 Cannabis Email Lists</p>
       </div>
     </footer>
   );

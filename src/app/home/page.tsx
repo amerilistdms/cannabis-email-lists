@@ -15,6 +15,7 @@ export const metadata: Metadata = createPageMetadata({
   description:
     "Reach adult cannabis and CBD consumers with opt-in email lists, mailing lists, and matched audiences from AmeriList. Request free counts for your market.",
   path: "/home",
+  image: "/images/homehero.jpg",
 });
 
 export default function HomePage() {

@@ -5,11 +5,10 @@ import { PhotoHero } from "@/components/PhotoHero";
 export function Hero() {
   return (
     <PhotoHero
-      tall
-      image="/images/cova-software-kx9jGa2DLDk-unsplash.jpg"
-      alt="Dispensary staff reviewing a customer order at the counter"
+      image="/images/homehero.jpg"
+      alt="Cannabis flower beside a branded jar and Zig-Zag papers"
       eyebrow="Opt-in lists for dispensaries, brands, and agencies"
-      objectPosition="center 35%"
+      objectPosition="center 48%"
       title={
         <h1 className="break-words text-[34px] font-semibold leading-[1.05] tracking-[-0.035em] text-frost sm:text-[48px] md:text-[60px]">
           Cannabis email lists

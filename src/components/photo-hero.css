@@ -1,16 +1,12 @@
 .photo-hero {
   position: relative;
   display: flex;
-  min-height: 78dvh;
+  min-height: 88dvh;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   overflow: hidden;
   background: #08140f;
   color: #f7faf7;
-}
-
-.photo-hero--tall {
-  min-height: 100dvh;
 }
 
 .photo-hero__photo {
@@ -20,7 +16,7 @@
 
 .photo-hero__photo img {
   object-fit: cover;
-  filter: saturate(0.92) contrast(1.05);
+  filter: saturate(0.94) contrast(1.04);
 }
 
 .photo-hero__fade {
@@ -28,14 +24,20 @@
   inset: 0;
   background:
     linear-gradient(
-      180deg,
+      90deg,
       rgba(8, 20, 15, 0.78) 0%,
-      rgba(8, 20, 15, 0.38) 18%,
-      rgba(8, 20, 15, 0.18) 42%,
-      rgba(8, 20, 15, 0.76) 78%,
-      #08140f 100%
+      rgba(8, 20, 15, 0.5) 38%,
+      rgba(8, 20, 15, 0.22) 72%,
+      rgba(8, 20, 15, 0.28) 100%
     ),
-    radial-gradient(ellipse 54% 42% at 10% 88%, rgba(36, 143, 82, 0.28), transparent 62%);
+    linear-gradient(
+      180deg,
+      rgba(8, 20, 15, 0.62) 0%,
+      rgba(8, 20, 15, 0.22) 28%,
+      rgba(8, 20, 15, 0.28) 68%,
+      rgba(8, 20, 15, 0.58) 100%
+    ),
+    radial-gradient(ellipse 50% 46% at 12% 58%, rgba(36, 143, 82, 0.22), transparent 64%);
 }
 
 .photo-hero__grain {
@@ -51,16 +53,17 @@
 .photo-hero__stage {
   position: relative;
   z-index: 1;
-  padding-top: 8rem;
+  padding-top: 5.5rem;
+  padding-bottom: 3.5rem;
 }
 
 @media (max-width: 767px) {
-  .photo-hero,
-  .photo-hero--tall {
-    min-height: 78dvh;
+  .photo-hero {
+    min-height: 88dvh;
   }
 
-  .photo-hero--tall {
-    min-height: 100dvh;
+  .photo-hero__stage {
+    padding-top: 5rem;
+    padding-bottom: 3rem;
   }
 }

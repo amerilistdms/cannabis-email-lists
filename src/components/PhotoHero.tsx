@@ -9,7 +9,6 @@ type PhotoHeroProps = {
   title: ReactNode;
   children: ReactNode;
   objectPosition?: string;
-  tall?: boolean;
 };
 
 export function PhotoHero({
@@ -19,10 +18,9 @@ export function PhotoHero({
   title,
   children,
   objectPosition = "center",
-  tall = false,
 }: PhotoHeroProps) {
   return (
-    <section className={`photo-hero${tall ? " photo-hero--tall" : ""}`} aria-label="Page hero">
+    <section className="photo-hero" aria-label="Page hero">
       <div className="photo-hero__photo">
         <Image
           src={image}
@@ -38,7 +36,7 @@ export function PhotoHero({
       <div className="photo-hero__fade" aria-hidden />
       <div className="photo-hero__grain" aria-hidden />
       <div className="photo-hero__stage">
-        <div data-hero className="mx-auto w-full max-w-[1120px] px-5 pb-14 md:px-10 md:pb-16">
+        <div data-hero className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
           <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-sand">
             {eyebrow}
           </p>

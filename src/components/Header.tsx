@@ -44,10 +44,6 @@ export function Header({ overDark = true }: HeaderProps) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
-
   const onDark = overDark && !scrolled;
   const docked = scrolled || !overDark;
 
@@ -63,6 +59,7 @@ export function Header({ overDark = true }: HeaderProps) {
             href="/home"
             className="flex min-w-0 shrink items-center gap-3"
             onClick={(e) => {
+              setOpen(false);
               if (pathname === "/home" || pathname === "/") {
                 e.preventDefault();
                 window.scrollTo({ top: 0, behavior: "smooth" });
@@ -113,7 +110,8 @@ export function Header({ overDark = true }: HeaderProps) {
           <div className="flex items-center gap-2">
             <Link
               href="/contact#contact-form"
-              className={`hidden rounded-md px-3.5 py-2 text-[13px] font-semibold sm:inline-flex ${
+              onClick={() => setOpen(false)}
+              className={`hidden rounded-full px-3.5 py-2 text-[13px] font-semibold sm:inline-flex ${
                 onDark ? "bg-frost text-navy-hero hover:bg-white" : "bg-navy-hero text-frost hover:bg-leaf"
               }`}
             >
@@ -175,7 +173,7 @@ export function Header({ overDark = true }: HeaderProps) {
               <Link
                 href="/contact#contact-form"
                 onClick={() => setOpen(false)}
-                className="mt-2 inline-flex w-fit rounded-md bg-leaf px-4 py-2.5 text-sm font-semibold text-white"
+                className="mt-2 inline-flex w-fit rounded-full bg-leaf px-4 py-2.5 text-sm font-semibold text-white"
               >
                 Get counts
               </Link>

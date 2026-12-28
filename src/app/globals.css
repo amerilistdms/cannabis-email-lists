@@ -93,12 +93,31 @@ video {
   }
 }
 
-.glass-panel {
-  background: rgba(244, 247, 245, 0.1);
-  border: 1px solid rgba(244, 247, 245, 0.18);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.22);
-  backdrop-filter: blur(16px) saturate(1.2);
-  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+.lift-card {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease;
+}
+
+.lift-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(61, 138, 88, 0.38);
+  background-color: #ffffff;
+  box-shadow: 0 18px 40px rgba(15, 28, 36, 0.1);
+}
+
+.lift-card:hover .lift-card__index {
+  color: #0f1c24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lift-card,
+  .lift-card:hover {
+    transform: none;
+    transition: none;
+  }
 }
 
 @keyframes splash-fade {

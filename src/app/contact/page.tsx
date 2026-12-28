@@ -56,7 +56,7 @@ export default function ContactPage() {
             </p>
             <ul className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
               {topics.map((item, index) => (
-                <li key={item} className="rounded-2xl bg-white px-5 py-4 text-sm text-foreground/75">
+                <li key={item} className="lift-card rounded-2xl border border-transparent bg-white px-5 py-4 text-sm text-foreground/75">
                   <span className="mr-2 font-semibold text-leaf">{String(index + 1).padStart(2, "0")}</span>
                   {item}
                 </li>

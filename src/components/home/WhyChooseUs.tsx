@@ -52,14 +52,14 @@ export function WhyChooseUs() {
           </p>
         </div>
 
-        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-12 grid gap-4 md:grid-cols-2">
           {offerings.map((item, index) => (
             <li
               key={item.title}
               data-reveal-child
-              className="rounded-2xl border border-navy/8 bg-mist/60 p-6"
+              className="lift-card rounded-2xl border border-navy/8 bg-mist/60 p-6 md:p-7"
             >
-              <p className="mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
+              <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
                 {String(index + 1).padStart(2, "0")}
               </p>
               <h3 className="mb-2 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
@@ -71,7 +71,7 @@ export function WhyChooseUs() {
         <div data-reveal-child className="mt-8">
           <Link
             href="/services"
-            className="inline-flex rounded-md bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
+            className="inline-flex rounded-full bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
           >
             All list services
           </Link>

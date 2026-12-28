@@ -6,13 +6,25 @@ import "./home-hero.css";
 export function Hero() {
   return (
     <section className="mail-hero" aria-label="Homepage hero">
+      <div className="mail-hero__photo">
+        <Image
+          src="/images/custom/blog-hero.jpg"
+          alt="Marketer working through a cannabis email campaign"
+          fill
+          loading="eager"
+          fetchPriority="high"
+          className="object-cover object-[center_28%]"
+          sizes="100vw"
+        />
+        <div className="mail-hero__photo-fade" aria-hidden />
+      </div>
       <div className="mail-hero__atmosphere" aria-hidden />
       <div className="mail-hero__grain" aria-hidden />
       <div className="mail-hero__vignette" aria-hidden />
 
       <div className="mail-hero__stage">
-        <div className="relative mx-auto grid w-full max-w-[1180px] grid-cols-1 items-center gap-10 px-5 py-10 md:px-10 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,460px)] lg:gap-8 lg:py-8">
-          <div data-hero className="min-w-0 max-w-[620px]">
+        <div className="relative mx-auto flex w-full max-w-[1180px] flex-1 items-end px-5 pb-16 pt-10 md:items-center md:px-10 md:pb-20 md:pt-8">
+          <div data-hero className="min-w-0 max-w-[560px]">
             <p className="mb-5 max-w-[34rem] text-[11px] font-semibold uppercase tracking-[0.14em] text-sand sm:tracking-[0.22em] md:text-xs">
               Opt-in lists for dispensaries, brands, and agencies
             </p>
@@ -38,25 +50,6 @@ export function Hero() {
             </div>
             <p className="mt-4 text-sm text-frost/50">Free market counts. No obligation.</p>
           </div>
-
-          <figure data-hero className="mail-hero__visual">
-            <div className="mail-hero__frame">
-              <Image
-                src="/images/custom/blog-hero.jpg"
-                alt="Marketer working through a cannabis email campaign"
-                fill
-                priority
-                className="object-cover object-center"
-                sizes="(max-width: 1024px) 100vw, 460px"
-              />
-            </div>
-            <div className="mail-hero__chip glass-panel">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-sand">
-                Free counts
-              </p>
-              <p className="mt-1 text-sm font-semibold text-frost">Email, mail, or both</p>
-            </div>
-          </figure>
         </div>
       </div>
     </section>

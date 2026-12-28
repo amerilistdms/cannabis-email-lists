@@ -98,8 +98,8 @@ export default function AboutPage() {
 
             <div className="grid gap-4 md:grid-cols-3">
               {pillars.map((item) => (
-                <article key={item.n} data-reveal-child className="rounded-[22px] bg-white p-6">
-                  <p className="mb-4 text-xs font-semibold tracking-[0.18em] text-leaf">{item.n}</p>
+                <article key={item.n} data-reveal-child className="lift-card rounded-[22px] border border-transparent bg-white p-6">
+                  <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.18em] text-leaf">{item.n}</p>
                   <h3 className="mb-3 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>
                   <p className="text-[15px] leading-6 text-foreground/70">{item.body}</p>
                 </article>

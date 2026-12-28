@@ -52,14 +52,14 @@ export function Audiences() {
           </Link>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2">
           {audiences.map((item, index) => (
             <article
               key={item.title}
               data-reveal-child
-              className="rounded-[22px] bg-white p-6 shadow-[0_10px_30px_rgba(15,28,36,0.04)]"
+              className="lift-card rounded-[22px] border border-transparent bg-white p-6 shadow-[0_10px_30px_rgba(15,28,36,0.04)]"
             >
-              <p className="mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
+              <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
                 {String(index + 1).padStart(2, "0")}
               </p>
               <h3 className="mb-2 text-lg font-semibold tracking-[-0.02em]">{item.title}</h3>

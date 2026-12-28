@@ -52,7 +52,7 @@ export function ArrowButton({
         event.preventDefault();
         scrollToHash(hash);
       }}
-      className={`inline-flex w-fit max-w-full items-center justify-center rounded-md px-5 py-3 text-sm font-semibold tracking-[-0.01em] transition-colors ${variants[variant]} ${className}`}
+      className={`inline-flex w-fit max-w-full items-center justify-center rounded-full px-5 py-3 text-sm font-semibold tracking-[-0.01em] transition-colors ${variants[variant]} ${className}`}
     >
       {children}
     </Link>

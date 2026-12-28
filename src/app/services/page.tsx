@@ -88,8 +88,8 @@ export default function ServicesPage() {
           <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
             <ol className="grid gap-4 sm:grid-cols-2">
               {services.map((item, index) => (
-                <li key={item.title} data-reveal-child className="rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8">
-                  <p className="mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
+                <li key={item.title} data-reveal-child className="lift-card rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8">
+                  <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
                     {String(index + 1).padStart(2, "0")}
                   </p>
                   <h2 className="mb-2 text-xl font-semibold tracking-[-0.02em]">{item.title}</h2>

@@ -26,7 +26,7 @@ const company = [
 
 export function Footer() {
   return (
-    <footer className="bg-navy-hero text-frost">
+    <footer className="border-t border-frost/10 bg-navy-hero text-frost">
       <div className="mx-auto flex w-full max-w-[1120px] flex-col gap-12 px-5 py-12 md:px-10 md:pt-14 md:pb-8">
         <div className="flex flex-col justify-between gap-10 lg:flex-row lg:gap-16">
           <div className="max-w-[300px]">

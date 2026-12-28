@@ -40,7 +40,7 @@ export function Solutions() {
           <Link
             data-reveal-child
             href="/contact#contact-form"
-            className="mt-8 inline-flex rounded-md bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
+            className="mt-8 inline-flex rounded-full bg-navy-hero px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-leaf"
           >
             Request free counts
           </Link>
@@ -51,7 +51,7 @@ export function Solutions() {
             <li
               key={step.id}
               data-reveal-child
-              className="grid gap-3 border-t border-navy/10 py-6 sm:grid-cols-[64px_1fr] sm:gap-6"
+              className="grid gap-3 border-t border-navy/10 py-6 transition-colors duration-200 hover:bg-mist/70 sm:grid-cols-[64px_1fr] sm:gap-6 sm:px-3"
             >
               <p className="text-sm font-semibold tracking-[0.16em] text-leaf">{step.id}</p>
               <div>

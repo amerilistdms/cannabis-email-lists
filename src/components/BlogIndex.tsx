@@ -79,12 +79,12 @@ export function BlogIndex() {
           <div className="grid w-full grid-cols-1 gap-10 md:grid-cols-3">
             {filtered.map((post) => (
               <article key={post.slug} className="flex flex-col gap-5">
-                <Link href={`/blog/${post.slug}`} className="relative block h-[220px] w-full overflow-hidden rounded-[22px]">
+                <Link href={`/blog/${post.slug}`} className="group relative block h-[220px] w-full overflow-hidden rounded-[22px]">
                   <Image
                     src={post.image}
                     alt={post.title}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                     sizes="(max-width: 768px) 100vw, 360px"
                     quality={90}
                   />

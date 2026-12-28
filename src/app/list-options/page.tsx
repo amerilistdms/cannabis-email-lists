@@ -75,9 +75,9 @@ export default function ListOptionsPage() {
               <article
                 key={item.title}
                 data-reveal-child
-                className="rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8"
+                className="lift-card rounded-2xl border border-navy/8 bg-mist/50 p-6 md:p-8"
               >
-                <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">
+                <p className="lift-card__index mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">
                   {String(index + 1).padStart(2, "0")}
                 </p>
                 <h2 className="mb-3 text-xl font-semibold tracking-[-0.02em]">{item.title}</h2>

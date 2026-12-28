@@ -27,10 +27,14 @@ export function Accuracy() {
           A tighter email list keeps the budget on buyers.
         </h2>
 
-        <div className="mt-12 grid gap-10 border-t border-navy/10 pt-10 md:grid-cols-3">
+        <div className="mt-12 grid gap-4 md:grid-cols-3">
           {points.map((point) => (
-            <article key={point.n} data-reveal-child>
-              <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-leaf">{point.n}</p>
+            <article
+              key={point.n}
+              data-reveal-child
+              className="lift-card rounded-2xl border border-navy/8 bg-frost p-6 md:p-7"
+            >
+              <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.18em] text-leaf">{point.n}</p>
               <h3 className="mb-3 text-lg font-semibold leading-snug tracking-[-0.02em]">{point.title}</h3>
               <p className="text-sm leading-6 text-foreground/70">{point.body}</p>
             </article>

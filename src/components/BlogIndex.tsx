@@ -36,23 +36,10 @@ export function BlogIndex() {
   const hasQuery = query.trim().length > 0;
 
   return (
-    <section className="bg-background pt-20">
+    <section className="bg-background">
       <div className="mx-auto w-full max-w-[1120px] px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-14">
-        <div data-hero className="mb-12 grid gap-8 border-b border-navy/10 pb-10 md:grid-cols-[minmax(0,1fr)_minmax(0,380px)] md:items-end">
-          <div>
-            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-leaf">
-              Journal
-            </p>
-            <h1 className="text-[36px] font-semibold leading-[1.05] tracking-[-0.035em] md:text-[52px]">
-              Notes on cannabis lists.
-            </h1>
-            <p className="mt-4 max-w-[520px] text-base leading-7 text-foreground/70">
-              Practical notes on email lists, mailing lists, and audience data for adult cannabis
-              and CBD campaigns.
-            </p>
-          </div>
-
-          <label className="flex w-full items-center gap-3 rounded-md border border-navy/15 bg-mist/50 px-4 py-3">
+        <div className="mb-12 flex justify-end border-b border-navy/10 pb-10">
+          <label className="flex w-full max-w-[420px] items-center gap-3 rounded-md border border-navy/15 bg-mist/50 px-4 py-3">
             <span className="sr-only">Search articles</span>
             <input
               value={query}

@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { ArrowButton } from "@/components/ArrowButton";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { PhotoHero } from "@/components/PhotoHero";
 import { ScrollEffects } from "@/components/ScrollEffects";
 import { createPageMetadata } from "@/lib/seo";
-import "./services-hero.css";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Cannabis List and Outreach Services",
   description:
     "Cannabis email lists, mailing lists, audience profiling, modeling, data enhancement, and multichannel support from AmeriList.",
   path: "/services",
-  image: "/images/obi-KW0rZJojScM-unsplash.jpg",
+  image: "/images/pot-head-coffee-nK_yoE7gYtY-unsplash.jpg",
 });
 
 const services = [
@@ -55,40 +54,25 @@ export default function ServicesPage() {
     <main className="flex-1">
       <ScrollEffects>
         <Header overDark />
-        <section className="services-hero" aria-label="Services hero">
-          <div className="services-hero__photo">
-            <Image
-              src="/images/obi-KW0rZJojScM-unsplash.jpg"
-              alt="Desk with a keyboard, phone, watch, and a cannabis product jar"
-              fill
-              loading="eager"
-              fetchPriority="high"
-              className="object-cover object-[center_40%]"
-              sizes="100vw"
-            />
-          </div>
-          <div className="services-hero__fade" aria-hidden />
-          <div className="services-hero__grain" aria-hidden />
-          <div className="services-hero__stage">
-            <div data-hero className="mx-auto w-full max-w-[1120px] px-5 pb-14 md:px-10 md:pb-16">
-              <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-sand">
-                List work and campaign support
-              </p>
-              <h1 className="max-w-[720px] break-words text-[34px] font-semibold leading-[1.06] tracking-[-0.04em] text-frost sm:text-[50px] md:text-[60px]">
-                Lists, email, and campaign support.
-              </h1>
-              <p className="mt-5 max-w-[520px] text-base leading-7 text-frost/80">
-                Cannabis Email Lists builds the audience and supports the outreach, so dispensaries
-                and brands can acquire customers without relying on restricted ad platforms.
-              </p>
-              <div className="mt-8">
-                <ArrowButton href="/contact#contact-form" variant="frost">
-                  Request a consultation
-                </ArrowButton>
-              </div>
-            </div>
-          </div>
-        </section>
+        <PhotoHero
+          image="/images/pot-head-coffee-nK_yoE7gYtY-unsplash.jpg"
+          alt="Notebook, coffee, and a CBD coffee bag on a wooden table"
+          eyebrow="List work and campaign support"
+          objectPosition="center 45%"
+          title={
+            <h1 className="break-words text-[34px] font-semibold leading-[1.06] tracking-[-0.04em] text-frost sm:text-[50px] md:text-[60px]">
+              Lists, email, and campaign support.
+            </h1>
+          }
+        >
+          <p className="text-base leading-7 text-frost/80">
+            Cannabis Email Lists builds the audience and supports the outreach, so dispensaries
+            and brands can acquire customers without relying on restricted ad platforms.
+          </p>
+          <ArrowButton href="/contact#contact-form" variant="frost">
+            Request a consultation
+          </ArrowButton>
+        </PhotoHero>
 
         <section data-reveal className="bg-background py-16 md:py-24">
           <div className="mx-auto w-full max-w-[1120px] px-5 md:px-10">
@@ -100,21 +84,21 @@ export default function ServicesPage() {
                 Eight services, one audience file.
               </h2>
             </div>
-            <ol className="divide-y divide-navy/10 border-y border-navy/10">
+            <div className="grid gap-4 sm:grid-cols-2">
               {services.map((item, index) => (
-                <li
+                <article
                   key={item.title}
                   data-reveal-child
-                  className="grid gap-2 py-6 transition-colors duration-200 hover:bg-mist/70 sm:grid-cols-[64px_minmax(0,280px)_1fr] sm:items-baseline sm:gap-6 sm:px-2"
+                  className="lift-card rounded-2xl border border-navy/8 bg-frost p-6 md:p-8"
                 >
-                  <p className="text-xs font-semibold tracking-[0.16em] text-leaf">
+                  <p className="lift-card__index mb-4 text-xs font-semibold tracking-[0.16em] text-leaf">
                     {String(index + 1).padStart(2, "0")}
                   </p>
-                  <h2 className="text-lg font-semibold tracking-[-0.02em]">{item.title}</h2>
+                  <h2 className="mb-2 text-xl font-semibold tracking-[-0.02em]">{item.title}</h2>
                   <p className="text-sm leading-6 text-foreground/70">{item.copy}</p>
-                </li>
+                </article>
               ))}
-            </ol>
+            </div>
           </div>
         </section>
         <div data-reveal>

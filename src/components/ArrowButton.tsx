@@ -30,10 +30,10 @@ export function ArrowButton({
 
   const variants = {
     frost: "bg-frost text-navy-hero hover:bg-white",
-    leaf: "bg-leaf text-white hover:bg-[#a8572d]",
+    leaf: "bg-leaf text-white hover:bg-[#1c7342]",
     navy: "bg-navy-hero text-frost hover:bg-leaf",
     ink: "bg-navy-hero text-frost hover:bg-leaf",
-    copper: "bg-leaf text-white hover:bg-[#a8572d]",
+    copper: "bg-leaf text-white hover:bg-[#1c7342]",
     light: "bg-frost text-navy-hero hover:bg-white",
     "outline-dark": "border border-navy/20 bg-transparent text-foreground hover:border-navy/50",
     "outline-white": "border border-frost/35 bg-transparent text-frost hover:border-frost/70",

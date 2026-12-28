@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f7f1e8;
-  --foreground: #241c17;
-  --navy: #2a221c;
-  --navy-hero: #1c1612;
-  --leaf: #c56a3a;
-  --sand: #d4b483;
-  --mist: #efe6d8;
-  --frost: #faf6f0;
-  --line: rgba(42, 34, 28, 0.12);
+  --background: #f3f6f3;
+  --foreground: #122018;
+  --navy: #1a3328;
+  --navy-hero: #08140f;
+  --leaf: #248f52;
+  --sand: #9dccb0;
+  --mist: #e6eee8;
+  --frost: #f7faf7;
+  --line: rgba(18, 32, 24, 0.12);
   --hero-min-height: 100svh;
 }
 
@@ -69,27 +69,27 @@ video {
 }
 
 .nav-dock-dark {
-  background: rgba(28, 22, 18, 0.82);
-  border-bottom: 1px solid rgba(250, 246, 240, 0.12);
+  background: rgba(8, 20, 15, 0.82);
+  border-bottom: 1px solid rgba(247, 250, 247, 0.12);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
   backdrop-filter: saturate(170%) blur(18px);
   -webkit-backdrop-filter: saturate(170%) blur(18px);
 }
 
 .nav-dock-light {
-  background: rgba(247, 241, 232, 0.88);
-  border-bottom: 1px solid rgba(42, 34, 28, 0.08);
-  box-shadow: 0 8px 24px rgba(28, 22, 18, 0.06);
+  background: rgba(243, 246, 243, 0.88);
+  border-bottom: 1px solid rgba(18, 32, 24, 0.08);
+  box-shadow: 0 8px 24px rgba(8, 20, 15, 0.06);
   backdrop-filter: saturate(170%) blur(18px);
   -webkit-backdrop-filter: saturate(170%) blur(18px);
 }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .nav-dock-dark {
-    background: rgba(28, 22, 18, 0.96);
+    background: rgba(8, 20, 15, 0.96);
   }
   .nav-dock-light {
-    background: rgba(247, 241, 232, 0.96);
+    background: rgba(243, 246, 243, 0.96);
   }
 }
 
@@ -103,13 +103,13 @@ video {
 
 .lift-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(197, 106, 58, 0.42);
-  background-color: #faf6f0;
-  box-shadow: 0 18px 40px rgba(28, 22, 18, 0.1);
+  border-color: rgba(36, 143, 82, 0.42);
+  background-color: #f7faf7;
+  box-shadow: 0 18px 40px rgba(8, 20, 15, 0.1);
 }
 
 .lift-card:hover .lift-card__index {
-  color: #1c1612;
+  color: #08140f;
 }
 
 @media (prefers-reduced-motion: reduce) {

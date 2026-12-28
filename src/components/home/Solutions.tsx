@@ -42,7 +42,7 @@ export function Solutions() {
           <Link
             data-reveal-child
             href="/contact#contact-form"
-            className="inline-flex rounded-full bg-leaf px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-[#a8572d]"
+            className="inline-flex rounded-full bg-leaf px-5 py-3 text-sm font-semibold text-frost transition-colors hover:bg-[#1c7342]"
           >
             Request free counts
           </Link>

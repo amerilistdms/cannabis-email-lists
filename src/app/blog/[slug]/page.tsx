@@ -192,7 +192,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
               <p data-reveal className="mt-14">
                 <Link href="/blog" className="text-sm font-semibold text-leaf hover:underline">
-                  ← Back to journal
+                  ← Back to blog
                 </Link>
               </p>
             </article>

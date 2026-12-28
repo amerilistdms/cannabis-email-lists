@@ -1,33 +1,44 @@
-.services-hero {
+.photo-hero {
   position: relative;
   display: flex;
   min-height: 78dvh;
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
-  background: #1c1612;
-  color: #faf6f0;
+  background: #08140f;
+  color: #f7faf7;
 }
 
-.services-hero__photo {
+.photo-hero--tall {
+  min-height: 100dvh;
+}
+
+.photo-hero__photo {
   position: absolute;
   inset: 0;
 }
 
-.services-hero__photo img {
+.photo-hero__photo img {
   object-fit: cover;
-  filter: saturate(0.88) contrast(1.06);
+  filter: saturate(0.92) contrast(1.05);
 }
 
-.services-hero__fade {
+.photo-hero__fade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(28, 22, 18, 0.9) 0%, rgba(28, 22, 18, 0.62) 16%, rgba(28, 22, 18, 0.34) 38%, rgba(28, 22, 18, 0.84) 78%, #1c1612 100%),
-    radial-gradient(ellipse 50% 40% at 12% 88%, rgba(197, 106, 58, 0.28), transparent 60%);
+    linear-gradient(
+      180deg,
+      rgba(8, 20, 15, 0.78) 0%,
+      rgba(8, 20, 15, 0.38) 18%,
+      rgba(8, 20, 15, 0.18) 42%,
+      rgba(8, 20, 15, 0.76) 78%,
+      #08140f 100%
+    ),
+    radial-gradient(ellipse 54% 42% at 10% 88%, rgba(36, 143, 82, 0.28), transparent 62%);
 }
 
-.services-hero__grain {
+.photo-hero__grain {
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -37,14 +48,19 @@
   background-size: 180px 180px;
 }
 
-.services-hero__stage {
+.photo-hero__stage {
   position: relative;
   z-index: 1;
   padding-top: 8rem;
 }
 
 @media (max-width: 767px) {
-  .services-hero {
-    min-height: 70dvh;
+  .photo-hero,
+  .photo-hero--tall {
+    min-height: 78dvh;
+  }
+
+  .photo-hero--tall {
+    min-height: 100dvh;
   }
 }

@@ -45,7 +45,7 @@ export function WhyChooseUs() {
               data-reveal-child
               className="max-w-[560px] text-[34px] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-[42px]"
             >
-              Email still reaches cannabis buyers when ads stall.
+              Email reaches cannabis buyers when ads can’t.
             </h2>
             <p data-reveal-child className="mt-5 max-w-[480px] text-[15px] leading-7 text-foreground/70">
               Lists are the start. The rest is the outreach that turns an adult consumer into a
